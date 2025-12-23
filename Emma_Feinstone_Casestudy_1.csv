@@ -1,0 +1,1658 @@
+Date,Post score,Post title,Body of the post,Top comment 1,Top comment 2,Top comment 3
+2024-09-02,3158,How to avoid 1/2-assed data analysis,,1st of February,"and then you set the cell to be a number and it's not 0,5 it's 4729024 for some reason","I see you, too, excel at copy and paste jobs."
+2024-12-29,1998,My Data Science Manifesto from a Self Taught Data Scientist,"**Background**
+
+I’m a self-taught data scientist, with about 5 years of data analyst experience and now about 5 years as a Data Scientist. I’m more math minded than the average person, but I’m not special. I have a bachelor’s degree in mechanical engineering, and have worked alongside 6 data scientists, 4 of which have PHDs and the other 2 have a masters. Despite being probably, the 6th out of 7 in natural ability, I have been the 2nd most productive data scientist out of the group.
+
+
+**Gatekeeping**
+
+Every day someone on this subreddit asks some derivative of “what do I need to know to get started in ML/DS?” The answers are always smug and give some insane list of courses and topics one must master. As someone who’s been on both sides, this is attitude extremely annoying and rampart in the industry. I don’t think you can be bad at math and have no pre-requisite knowledge, and be successful, but the levels needed are greatly exaggerated. Most of the people telling you these things are just posturing due to insecurity.
+
+
+
+As a mechanical engineering student, I had at least 3 calculus courses, a linear algebra course, and a probability course, but it was 10+ years before I attempted to become a DS, and I didn’t remember much at all. This sub, and others like it, made me think I had to be an expert in all these topics and many more to even think about trying to become a data scientist. 
+
+
+
+When I started my journey, I would take coding, calculus, stats, linear algebra, etc. courses. I’d take a course, do OK in it, and move onto the next thing. However, eventually I’d get defeated because I realized I couldn’t remember much from the courses I took 3 months prior. It just felt like too much information for me to hold at a single time while working a full-time job. I never got started on actually solving problems because the internet and industry told me I needed to be an expert in all these things.
+
+
+**What you actually need**
+
+The reality is, 95% of the time you only need a basic understanding of these topics. Projects often require a deeper dive into something else, but that's a case by case basis, and you figure that out as you go.
+
+
+For calculus, you don't need to know how to integrate multivariable functions by hand. You need to know that derivatives create a function that represents the slope of the original function, and that where the derivative = 0 is a local min/max. You need to know integrals are area under the curve.
+
+
+
+For stats, you need to understand what a p value represents. You don't need to know all the different tests, and when to use them. You need to know that they exist and why you need them. When it's time to use one, just google it, and figure out which one best suits your use case.
+
+
+
+For linear algebra, you don't need to know how to solve for eigenvectors by hand, or whatever other specific things you do in that class. You need to know how to ‘read’ it. It is also helpful to know properties of linear algebra. Like the cross product of 2 vectors yields a vector perpendicular to both.
+
+
+
+For probability, you need to understand basic things, but again, just google your specific problem.
+
+
+
+You don't need to be an expert software dev. You need to write ok code, and be able to use chatGPT to help you improve it little by little.
+
+
+
+You don't need to know how to build all the algorithms by hand. A general understanding of how they work is enough in 95% of cases.
+
+
+
+Of all of those things, the only thing you absolutely NEED to get started is basic coding ability. 
+
+
+
+By far the number one technical ability needed to 'master' is understanding how to ""frame"" your problem, and how to test and evaluate and interpret performance. If you can ensure that you're accurately framing the problem and evaluating the model or alogithm, with metrics that correctly align with the use case, that's enough to start providing some real value. I often see people asking things like ""should I do this feature engineering technique for this problem?"" or “which of these algorithms will perform best?”. The answer should usually be, ""I don't know, try it, measure it, and see"". Understanding how the algorithms work can give you clues into what you should try, but at the end of the day, you should just try it and see.   
+
+
+
+Despite the posturing in the industry, very few people are actually experts in all these domains. Some people are better at talking the talk than others, but at the end of the day, you WILL have to constantly research and learn on a project by project basis. That’s what makes it fun and interesting. As you gain PRACTICAL experience, you will grow, you will learn, you will improve beyond what you could've ever imagined. Just get the basics down and get started, don't spin your wheels trying and failing to nail all these disciplines before ever applying anything.
+
+
+
+The reason I’m near the top in productivity while being near the bottom in natural and technical ability is my 5 years of experience as a data analyst at my company. During this time, I got really good at exploring my companies’ data. When you are stumped on problem, intelligently visualizing the data often reveals the solution. I’ve also had the luxury of analyzing our data from all different perspectives. I’d have assignments from marketing, product, tech support, customer service, software, firmware, and other technical teams. I understand the complete company better than the other data scientists. I’m also just aware of more ‘tips and tricks’ than anyone else.  
+
+
+
+Good domain knowledge and data exploration skills with average technical skills will outperform good technical skills with average domain knowledge and data exploration almost every time. 
+
+
+**Advice for those self taught**
+
+
+I’ve been on the hiring side of things a few times now, and the market is certainly difficult. I think it would be very difficult for someone to online course and side project themselves directly into a DS job. The side project would have to be EXTREMELY impressive to be considered. However, I think my path is repeatable.
+
+
+
+I taught myself basic SQL and Tableau and completed a few side projects. I accepted a job as a data analyst, in a medium sized (100-200 total employees) on a team where DS and DA shared the same boss. The barrier to DA is likely higher than it was ~10 years ago, but it's definitely something achievable. My advice would be to find roles that you have some sort of unique experience with, and tailor your resume to that connection. No connection is too small. For example, my DA role required working with a lot of accelerometer data. In my previous job as a test engineer, I sometimes helped set up accelerometers to record data from the tests. This experience barely helped me at all when actually on the job, but it helped my resume actually get looked at. For entry level jobs employers are looking for ANY connection, because most entry level resumes all look the same.
+
+
+The first year or two I excelled at my role as a DA. I made my boss aware that I wanted to become a DS eventually. He started to make me a small part of some DS projects, running queries, building dashboards to track performance and things like that. I was also a part of some of the meetings, so I got some insight into how certain problems were approached. 
+
+
+
+My boss made me aware that I would need to teach myself to code and machine learning. My role in the data science projects grew over time, but I was ultimately blocked from becoming a DS because I kept trying and failing to learn to code and the 25 areas of expertise reddit tells you that you need by taking MOOCs. 
+
+  
+
+Eventually, I paid up for DataQuest. I naively thought the course would teach me everything I needed to know. While you will not be proficient in anything DS upon completing, the interactive format made it easy to jump into 30-60 minutes of structured coding every day. Like a real language consistency is vital. 
+
+
+
+Once I got to the point where I could do some basic coding, I began my own side project. THIS IS THE MOST IMPORTANT THING. ONCE YOU GET THE BASELINE KNOWLEDGE, JUST GET STARTED WORKING ON THINGS. This is where the real learning began. You'll screw things up, and that's ok. Titanic problem is fine for day 1, but you really need a project of your own. I picked a project that I was interested in and had a function that I would personally use (I'm on V3 of this project and it's grown to a level that I never could've dreamed of at the time). This was crucial in ensuring that I stuck with the project, and had real investment in doing it correctly. When I didn’t know how to do something in the project, I would research it and figure it out. This is how it works in the real world.
+
+
+
+After 3 months of Dataquest and another 3 of a project (along with 4 years of being a data analyst) I convinced my boss to assign me DS project. I worked alongside another data scientist, but I owned the project, and they were mostly there for guidance, and coded some of the more complex things. I excelled at that project, and was promoted to data scientist, and began getting projects of my own, with less and less oversight. We have a very collaborative work environment, and the data scientists are truly out to help each other. We present our progress to each other often which allows us all to learn and improve. I have been promoted twice since I began DS work.
+
+
+
+I'd like to add that you can almost certainly do all this in less time than it took me. I wasted a lot of time spinning my wheels. ChatGPT is also a great resource that could also increase your learning speed. Don't blindly use it, but it's a great resource.
+
+
+**Tldr:** Sir this is Wendy’s.
+
+**Edit:** I’m not saying to never go deeper into things, I’m literally always learning. I go deeper into things all the time. Often in very niche domains, but you don't need to be a master in all things get started or even excel. Be able to understand generalities of those domains, and dig deeper when the problem calls for it. Learning a concept when you have a direct application is much more likely to stick.
+
+
+I thought it went without saying, but I’m not saying those things I listed are literally the only things you need to know about those topics, I was just giving examples of where relatively simple concepts were way more important than specifics.
+
+**Edit #2:** I'm not saying schooling is bad. Yes obviously having a masters and/or PhD is better than not. I'm directing this to those who are working a full time job who want to break into the field, but taking years getting a masters while working full time and going another 50K into debt is unrealistic","As a stats professor who teaches DS, your point about evaluation is especially important with the rise in generative models. It was already a challenge getting DS students to think critically about the *practical* performance of their models before LLMs, and now model evaluation more important than ever.
+
+While I agree that you don’t need to memorize all the statistical models and tests as long as you’re aware of where to find them and how to use them, I’ll add that it’s equally important to know *when* to reach for them. Too many students struggle with recognizing when a problem calls for statistical testing rather than classification. When all you know is ML, everything looks like a prediction problem.
+
+And communication!!! If you can’t explain the relevance of your results to laypeople, you’re not going to be an effective data scientist.","The other big thing you didn't mention is recognizing the importance and different ways to clean and prepare data. Honestly, it shouldn't need to be said, but I just worked under a senior data scientist on a consulting gig that didn't think that step was important at all. I literally facepalmed watching them train a model on a dataset with over 50% null values and duplicates. Understanding the actual meaning and importance behind ""garbage in, garbage out"" should be the absolute bare minimum for any DS","Honestly, this is so refreshing to read and I appreciate you taking the time to write it. Motivating."
+2024-07-01,1818,"You're not helping, Excel! please STOP HELPING!!!",,"Why doesn't someone at Microsoft just spend some time fixing this issue?
+
+
+ I'd be fine with Excel thinking shit is a date if it only affected the formatting, but it also then changes the actual raw data into a date.
+This has been an issue since the 90's how is there still not a ""don't change my raw data"" button?",I have a product code like 12.30. Both tried to convert it into 12.3. Most of the time these helps dont really help. I know what I am trying dont correct me.,Ok this is a meme but Excel is infuriating because of this. I open some csv directly on VS Code and replace characters just so I don’t need to deal with this bullshit
+2024-01-31,1702,Friendly reminder not to work too hard. You'll just get fired,"The year just started and there are already over 50K layoffs. The latest one is UPS, including some data professionals at corporate. These are people who worked hard, built a career with the company over extremely long period of time, stayed loyal, 3% merit increases, worked extra hours because they believed that they were contributing to a better future for the company and themselves.... And they were laid off without a second thought for cost saving. Yeah, Because that makes so much sense, right? Record-breaking profits every year is an unattainable goal, and it's stupid that here in the USA, we are one of the only countries that keeps pushing for this while other countries are leaving us in the dust with their quality of life....
+
+
+So just remember. If you're thinking about doing some overtime for free, or going above and beyond just for a pat on the back, don't do it. You only have so many years on Earth. Focus on your own life and prioritize yourself, always","I'm in HR Workforce management,
+
+Let me tell you, C-Suite usually only ask for Salaries by job profiles. That's it. No engagement scores, performance metrics, Management reviews. Nada. They rarely dig into the specifics of who you are as a person, rather the role you play in the company and what roles are ""expendable"".
+
+It blows my mind how unscientific and how broad the brushstrokes are when they layoff people. It's literally the most awkward and clunky way to save money. It's as if Finance went through a car and started tearing up things they don't need with 0 knowledge of how a car actually works. For the most part they will 100% save money, but in the long term, that car will fall apart and the remaining pieces are overworked and fail sooner. Taking off hubcaps, spare tires, air caps....","I agree. I'm going through something similar as well. Worked my ass off to help build a company since 2019, and then throughout the pandemic, for that company to just say that my performance is poor last year and they are unable to give me any promotion or increment.
+
+Then, they switched my job scope to something outside of my role (I know, this is a way for them to ""fire"" me without firing me). And I couldn't take it, so I decided to quit, and the company was happy to sign me off.
+
+5 years of hard work, day and night, and on weekends too (especially during the pandemic when everyone was stuck inside) and it all summed up to them quietly kicking me out.","I lost my job three times in a row, so I think loyalty is overrated."
+2024-02-27,1389,Data scientist quits her job at Spotify,In summary and basically talks about how she was managing a high priority product at Spotify after 3 years at Spotify. She was the ONLY DATA SCIENTIST working on this project and with pushy stakeholders she was working 14-15 hour days. Frankly this would piss me the fuck off. How the hell does some shit like this even happen? How common is this? For a place like Spotify it sounds quite shocking. How do you manage a “pushy” stakeholder?,You can’t manage a pushy stakeholder unless your boss supports you.,"> How do you manage a “pushy” stakeholder?
+
+I'm a SWE, not a data scientist, but my answer for a case like this is quite simple.
+
+Me: ""I'm struggling to meet the demands here. My understanding is that this is a very important and high priority initiative, is that right?""
+
+Stakeholder: ""Yes, it's very high priority and urgent.""
+
+Me: ""So why am I the only person who's working on it? Can we get more resources?""
+
+Then the stakeholder is forced to either backtrack and admit that the urgency and priority isn't as high as they're making it out to be, or else is forced up the chain of command to provide additional resources.
+
+If this seems confrontational, _it is_. If you work at a place where you feel afraid to have a direct conversation like this, you need to get out regardless.","This is not uncommon, especially for data scientists embedded into non-data teams as she was. Ultimately, stakeholders dont understand the time silent work takes (interpreting requirements, sourcing or even extracting data, due dilligence in data interpretation, data processing, storytelling, generating visualizations) as its outside their domain and have their own prios/deadlines to worry about. Tbf, I’m a DS and cant even properly estimate how long a request will take unless using data I produced or am super familiar with.         
+
+Add on top, managing changing requirements and the enormous level of context switching between trying to do deep work and sporading meetings in all levels of the org (your immediate stakeholders, your team, company-wide, etc) and Slack messages. So, data scientists are asked for work beyond the time or mental bandwidth they have.         
+
+The DS role can be VERY ambiguous and unstructured (even in good companies like Spotify), stories like this are the unfortunate consequence. I’m personally preparing myself to transition to slightly more structured job types within tech because each of my DS roles is completely different from the next, including in the tasks I do or the knowledge I’m expected to have."
+2024-02-19,1058,The BS they tell about Data Science…,"1. In what world does a Director of DS only make $200k, and the VP of Anything only make $210k???
+
+2. In what world does the compensation increase become smaller, the higher the promotion? 
+
+3. They present it as if this is completely achievable just by “following the path”, while in reality it takes a lot of luck and politics to become anything higher than a DS manager, and it happens very rarely. ",Wait... who's paying Analysts 90k🧐,The real bs is we can start right here lol,Meanwhile to anyone outside of the US these salaries are absolutely insane. Glassdoor says the average DS in the UK makes £52k which is around $65k.
+2024-10-08,1054,A guide to passing the A/B test interview question in tech companies,"Hey all,
+
+I'm a Sr. Analytics Data Scientist at a large tech firm (not FAANG) and I conduct about \~3 interviews per week. I wanted to share my advice on how to pass A/B test interview questions as this is an area I commonly see candidates get dinged. Hope it helps.
+
+Product analytics and data scientist interviews at tech companies often include an A/B testing component. Here is my framework on how to answer A/B testing interview questions. Please note that this is not necessarily a guide to design a good A/B test. Rather, it is a guide to help you convince an interviewer that you know how to design A/B tests.
+
+**A/B Test Interview Framework**
+
+Imagine during the interview that you get asked “Walk me through how you would A/B test this new feature?”. This framework will help you pass these types of questions.
+
+**Phase 1: Set the context for the experiment. Why do we want to AB test, what is our goal, what do we want to measure?**
+
+1. The first step is to clarify the purpose and value of the experiment with the interviewer. Is it even worth running an A/B test? Interviewers want to know that the candidate can tie experiments to business goals.
+2. Specify what exactly is the treatment, and what hypothesis are we testing? Too often I see candidates fail to specify what the treatment is, and what is the hypothesis that they want to test. It’s important to spell this out for your interviewer. 
+3. After specifying the treatment and the hypothesis, you need to define the metrics that you will track and measure.
+   * Success metrics: Identify at least 2-3 candidate success metrics. Then narrow it down to one and propose it to the interviewer to get their thoughts.
+   * Guardrail metrics: Guardrail metrics are metrics that you do not want to harm. You don’t necessarily want to improve them, but you definitely don’t want to harm them. Come up with 2-4 of these.
+   * Tracking metrics: Tracking metrics help explain the movement in the success metrics. Come up with 1-4 of these.
+
+**Phase 2: How do we design the experiment to measure what we want to measure?**
+
+1. Now that you have your treatment, hypothesis, and metrics, the next step is to determine the unit of randomization for the experiment, and when each unit will enter the experiment. You should pick a unit of randomization such that you can measure success your metrics, avoid interference and network effects, and consider user experience.
+   * As a simple example, let’s say you want to test a treatment that changes the color of the checkout button on an ecommerce website from blue to green. How would you randomize this? You could randomize at the user level and say that every person that visits your website will be randomized into the treatment or control group. Another way would be to randomize at the session level, or even at the checkout page level. 
+   * When each unit will enter the experiment is also important. Using the example above, you could have a person enter the experiment as soon as they visit the website. However, many users will not get all the way to the checkout page so you will end up with a lot of users who never even got a chance to see your treatment, which will dilute your experiment. In this case, it might make sense to have a person enter the experiment once they reach the checkout page. You want to choose your unit of randomization and when they will enter the experiment such that you have minimal dilution. In a perfect world, every unit would have the chance to be exposed to your treatment.
+2. Next, you need to determine which statistical test(s) you will use to analyze the results. Is a simple t-test sufficient, or do you need quasi-experimental techniques like difference in differences? Do you require heteroskedastic robust standard errors or clustered standard errors?
+   * The t-test and z-test of proportions are two of the most common tests.
+3. The next step is to conduct a power analysis to determine the number of observations required and how long to run the experiment. You can either state that you would conduct a power analysis using an alpha of 0.05 and power of 80%, or ask the interviewer if the company has standards you should use.
+   * I’m not going to go into how to calculate power here, but know that in any AB  test interview question, you will have to mention power. For some companies, and in junior roles, just mentioning this will be good enough. Other companies, especially for more senior roles, might ask you more specifics about how to calculate power. 
+4. Final considerations for the experiment design: 
+   * Are you testing multiple metrics? If so, account for that in your analysis. A really common academic answer is the Bonferonni correction. I've never seen anyone use it in real life though, because it is too conservative. A more common way is to control the False Discovery Rate. You can google this. Alternatively, the book [Trustworthy Online Controlled Experiments](https://amzn.to/4dzXyZP) by Ron Kohavi discusses how to do this (note: this is an affiliate link). 
+   * Do any stakeholders need to be informed about the experiment? 
+   * Are there any novelty effects or change aversion that could impact interpretation?
+5. If your unit of randomization is larger than your analysis unit, you may need to adjust how you calculate your standard errors.
+6. You might be thinking “why would I need to use difference-in-difference in an AB test”? In my experience, this is common when doing a geography based randomization on a relatively small sample size. Let’s say that you want to randomize by city in the state of California. It’s likely that even though you are randomizing which cities are in the treatment and control groups, that your two groups will have pre-existing biases. A common solution is to use difference-in-difference. I’m not saying this is right or wrong, but it’s a common solution that I have seen in tech companies.
+
+**Phase 3:** **The experiment is over. Now what?**
+
+1. After you “run” the A/B test, you now have some data. Consider what recommendations you can make from them. What insights can you derive to take actionable steps for the business? Speaking to this will earn you brownie points with the interviewer.
+   * For example, can you think of some useful ways to segment your experiment data to determine whether there were heterogeneous treatment effects?
+
+**Common follow-up questions, or “gotchas”**
+
+These are common questions that interviewers will ask to see if you really understand A/B testing.
+
+* Let’s say that you are mid-way through running your A/B test and the performance starts to get worse. It had a strong start but now your success metric is degrading. Why do you think this could be?
+   * A common answer is novelty effect
+* Let’s say that your AB test is concluded and your chosen p-value cutoff is 0.05. However, your success metric has a p-value of 0.06. What do you do?
+   * Some options are: Extend the experiment. Run the experiment again.
+   * You can also say that you would discuss the risk of a false positive with your business stakeholders. It may be that the treatment doesn’t have much downside, so the company is OK with rolling out the feature, even if there is no true improvement. However, this is a discussion that needs to be had with all relevant stakeholders and as a data scientist or product analyst, you need to help quantify the risk of rolling out a false positive treatment.
+* Your success metric was stat sig positive, but one of your guardrail metrics was harmed. What do you do?
+   * Investigate the cause of the guardrail metric dropping. Once the cause is identified, work with the product manager or business stakeholders to update the treatment such that hopefully the guardrail will not be harmed, and run the experiment again.
+   * Alternatively, see if there is a segment of the population where the guardrail metric was not harmed. Release the treatment to only this population segment.
+* Your success metric ended up being stat sig negative. How would you diagnose this? 
+
+I know this is really long but honestly, most of the steps I listed could be an entire blog post by itself. If you don't understand anything, I encourage you to do some more research about it, or get the book that I linked above (I've read it 3 times through myself). Lastly, don't feel like you need to be an A/B test expert to pass the interview. We hire folks who have no A/B testing experience but can demonstrate framework of designing AB tests such as the one I have just laid out. Good luck!","I also give many interviews that cover AB testing, this is a generally really solid guide! I also tend to ask about managing pre-experimental imbalance (like, say, CUPED though I dont care about that specifically), Bayesian approaches to AB testing, and framing AB testing analysis as a regression task.
+
+> Let’s say that your AB test is concluded and your chosen p-value cutoff is 0.05. However, your success metric has a p-value of 0.06. What do you do?
+
+If I asked this I'd hope for an answer like ""who cares lol, just launch it.""
+
+Another question - the success of this experiment is a necessity for the promo doc of someone above you. How do we analyze a negative result until its positive ;)?","How do you estimate your effect size, or where do you typically get your effect size?",">  Let’s say that your AB test is concluded and your chosen p-value cutoff is 0.05. However, your success metric has a p-value of 0.06. What do you do?
+
+>  Some options are: Extend the experiment. Run the experiment again.
+
+
+Is this p-hacking?"
+2024-10-18,978,the R vs Python debate is exhausting,"just pick one or learn both for the love of god.
+
+yes, python is excellent for making a production level pipeline. but am I going to tell epidemiologists to drop R for it? nope. they are not making pipelines, they're making automated reports and doing EDA. it's fine. do I tell biostatisticans in pharma to drop R for python? No! These are scientists, they are focusing on a whole lot more than building code. R works fine for them and there are frameworks in R _built specifically for them_.
+
+and would I tell a data engineer to replace python with R? no. good luck running R pipelines in databricks and maintaining its code.
+
+I think this sub underestimates how many people write code for data manipulation, analysis, and report generation that _are not_ and _will not_ build a production level pipelines. 
+
+Data science is a huge umbrella, there is room for both freaking languages.
+",I learned both. Now the war is inside me.,"Use the best tool for the job. Learn both, master one. They both have staying power, huge user bases, and a massive package ecosystem, so neither is going anyplace anytime soon.","To play devil's advocate as someone who would tell you to learn Python over R if you asked me: the support for advanced statistical methods in R out of the box is great. Python isn't even close to matching it. Learning some R has absolutely helped me continue my statistics self-education, because most of the best books use R. They both have a place."
+2024-09-09,957,An actual graph made by actual people.,,"Bar Charts (which this essentially is) can be very misleading when the y-axis does not start at 0.
+
+Edit: spelling",A woman from the India is as tall as the knee of a woman from Latvia?!,"Imagine Dutch women, at 5'7+ they are roughly 7 times taller than Indian women, I have never realized that..."
+2024-05-05,910,Just talked to some MDs about data science interviews and they were horrified.,"RANT:
+
+I told them about the interview processes, live coding tests ridiculous assignments and they weren't just bothered by it they were completely appalled.  They stated that if anyone ever did on the spot medicine knowledge they hospital/interviewers would be blacklisted bc it's possibly the worst way to understand a doctors knowledge. Research and expanding your knowledge is the most important part of being a doctor....also a data scientist.
+
+HIRING MANAGERS BE BETTER","I hate live coding and take home projects as much as the next person, but I don’t think comparing DS interviewing with MD interviewing makes much sense. MDs all go through a much more rigorous training, with credentialing, standardized testing, and peer review before getting to the job market. There’s just a baseline level of quality that can be expected of an MD that can’t reasonably be expected of all DS. It can reasonably be expected that any doctor has some set of medical skills. If a DS says they know something, it’s far less certain that they actually do. Now, there is certainly a subset of DS where these expectations hold, but not all employers can/will hire from that pool.","I… don’t really understand the horror since a huge part of physician training involves being “pimped” (not my term), which is exactly this - being asked on the spot for medical knowledge. ","As both a physician and data scientist, I'll say I wish physician interviews had at least some element of testing your professional capability. It's strictly a popularity contest (or rather, employers gauging how much they can exploit a candidate), with basically no evaluation of how high-quality your care will be."
+2024-12-09,906,Thoughts? Please enlighten us with your thoughts on what this guy is saying. ,,[deleted],"I've observed a growing trend of treating ML and AI as purely software engineering tasks. As a result, discussions often shift away from the core focus of modeling and instead revolve around APIs and infrastructure. Ultimately, it doesn't matter how well you understand OOP or how EC2 works if your model isn't performing properly. This issue becomes particularly difficult to address, as many data scientists and software engineers come from a computer science background, which often leads to a stronger emphasis on software aspects rather than the modeling itself.","Really depends on what you want to do?
+Straight up ds !maybe! u can get away without
+But for any role that actually requires you to write productions code nah u need basics"
+2024-03-05,886,Everything I've been doing is suddenly considered AI now,"Anyone else experience this where your company, PR, website, marketing, now says their analytics and DS offerings are all AI or AI driven now?
+
+All of a sudden, all these Machine Learning methods such as OLS regression (or associated regression techniques), Logistic Regression, Neural Nets, Decision Trees, etc...All the stuff that's been around for decades underpinning these projects and/or front end solutions are now considered AI by senior management and the people who sell/buy them. I realize it's on larger datasets, more data, more server power etc, now, but still.
+
+Personally I don't care whether it's called AI one way or another, and to me it's all technically intelligence which is artificial (so is a basic calculator in my view); I just find it funny that everything is AI now.",Ride the wave 🌊 just make sure to have savings when it crashes,"IMO, the greatest achievement of AI is companies convincing others that everything is the product of AI.","10+ years ago it was all ""Big Data"".
+
+Most of it still is.
+
+And much it was also AI at the time.  The technical definition of AI is pretty broad."
+2024-12-13,859,"0 based indexing vs 1 based indexing, preferences? ",,"In Scala, some objects are 0-indexed and other objects are 1-indexed. After getting through that module in grad school, my only strong opinion is that a language should be consistent.","0 index means no offset means first item, comes from the fact that array index under the hood is an offset from a pointer pointing to the first element.","0 is idiomatic in the vast majority of languages and if you want to bring 1 based indexing you are going to need a VERY compelling reason. There are tradeoffs and neither 0 nor 1 based are strictly superior, so defer to the idiom.
+
+An interesting history lesson about this topic: https://exple.tive.org/blarg/2013/10/22/citation-needed/"
+2024-12-15,840,Data science is a luxury for almost all companies,"Let's face it, most of the data science project you work on only deliver small incremental improvements. Emphasis on the word ""most"", l don't mean all data science projects.
+Increments of 3% - 7% are very common for data science projects.
+I believe it's mostly useful for large companies who can benefit from those small increases, but small companies are better of with some very simple ""data science"". They are also better of investing in a website/software products which could create entire sources of income, rather than optimizing their current sources.
+",Cost center vs profit center,"I would be doing projects of small, incremental gains, but being the only person that knows SQL, I am instead a human interface to SQL for all the people that need to make ""data driven decisions."" I am a very, very expensive analyst.","I think this is kind of a narrow view of what data science is. Data science as a source of business advice and optimization, sure. But that's not the only kind of data scientist. For my company predictive models are a core part of the product, so it's not really a luxury."
+2024-05-03,825,Put my foot down and refused to go ahead with what would amount to almost 8 hours of interviews for a senior data scientist position.,"I initially was  going to have a quick call (20 minutes) with a recruiter that ended up taking almost 45 minutes where I feel I was grilled enough on my background, it wasn't just do you know, x,y and z? They delved much deeper, which is fine, I suppose it helps figuring out right away if the candidate has at least the specific knowledge before they try to test it. But after that the recruiter stated that the interview process was over several days, as they like to go quick:
+
+ - 1.5 hours long interview with the HM
+ - 1.5 hours long interview focusing on coding + general data science.
+ - 1.5 hours long interview focusing on machine learning.
+ - 1.5 hour long interview with the entire team, general aspect questions.
+ - 1 hour long interview with the VP of data science.
+
+
+So between the 7 hours and the initial 45 minutes, I am expected to miss the equivalent of an entire day of work, so they can ask me unclear questions or on issues unrelated to work.
+
+
+I told the recruiter, I need to bow out and this is too much. It would feel like I insulted the entire lineage of the company after I said that. They started talking about how that's their process, and it is the same for all companies to require this sort of vetting. Which to be clear, there is no managing people, I am still an individual recruiter. I just told them that's unreasonable, and good luck finding a candidate.
+
+
+The recruiter wasn't unprofessional, but they were definitely surprised that someone said no to this hiring process.","I've also said no to an organization's extensive interview process and they were similarly baffled.
+
+If it is a position I am very interested in due to the work, pay, etc... I will jump through some hoops... But there IS a limit.
+
+Edit:
+
+To be fair, for my most recent role, I probably spent around 9 hours in total during the interview process across a few weeks.
+
+- Screening call with recruiter ~ 20 mins
+- Live coding + general DS topics interview ~ 40 mins
+- Take-home Case Study ~ 4 hours
+- Case Study review ~ 1 hour
+- Informal Dinner with management ~ 2 hours
+- Informal introduction to second C-suite exec ~ 20 mins
+- Multiple short touch bases with recruiter throughout process ~ 20 mins total
+
+The only reason I was willing to jump through these hoops was because the position genuinely seemed like a fantastic fit for me and the pay was a significant increase from my last job (which I was growing more discontented with every day). And so far... I love my new position and am very happy I was willing to put in the effort.","I just did:
+
+0.5 hour initial interview
+
+Take home project that probably took 2-3 hours
+
+4 back-to-back 0.5 hour interviews
+
+1 hour in person interview to review take home project
+
+So 6ish hours for senior/lead position. Was told they’d have a decision today so I guess we’ll see 😬
+
+EDIT: Didn’t get the job but did get an offer for a position I did 1 30 minute interview for 🥴 so I guess the moral of the story is be more like OP.
+
+EDIT 2: Appreciate everyone’s support ❤️","I recall a Bloomberg recruiter asking me if I could commit to an interview process with 7 rounds. Not sure if their process is the same, but I was honest and said I didn't have that kinda time. For me, the problem is not so much the time/meetings as it is the maintained stress of the whole ordeal."
+2024-12-17,800,"a ""data scientist handbook"" for 2025 as a public Github repo","A while back, I created this public GitHub repo with links to resources (e.g. books, YouTube channels, communities, etc..) you can use to learn Data Science, navigate the markt and stay relevant.
+
+Each category includes only 5 resources to ensure you get the most valuable ones without feeling overwhelmed by too many choices.
+
+And I recently made updates in preparation for 2025 (including free resources to learn GenAI and SQL)
+
+Here’s the link:
+
+https://github.com/andresvourakis/data-scientist-handbook
+
+Let me know if there’s anything else you’d like me to include (or make a PR). I’ll vet it and add it if its valuable.
+
+I hope this helps 🙏",This is great! Just lost my job. I need to start preparing for interviews. Thanks for sharing!,"It's rather convienient that all the paid content is to your own work, huh?
+
+This is just disguised self-promotion with some of the best known resources on the internet linked.","Looks useful, thanks dude"
+2024-03-11,796,Turns out my best data science work is helping Redditors get jobs...,,I’ve mentored a few friends into getting better jobs and careers than myself. They were starting at nothing. Somehow I can’t figure out how to do this for myself.,Are you looking to help more people lol?,What would be your advice for a new grad seeking roles in the market?
+2024-03-20,782,A data scientist got caught lying about their project work and past experience during interview today,"I was part of an interview panel for a staff data science role. The candidate had written a really impressive resume with lots of domain specific project work experience about creating and deploying cutting-edge ML products. They had even mentioned the ROI in millions of dollars. The candidate started talking endlessly about the ML models they had built, the cloud platforms they'd used to deploy, etc. But then, when other panelists dug in, the candidate could not answer some domain specific questions they had claimed extensive experience for. So it was just like any other interview.
+
+One panelist wasn't convinced by the resume though. Turns out this panelist had been a consultant at the company where the candidate had worked previously, and had many acquaintances from there on LinkedIn as well. She texted one of them asking if the claims the candidate was making were true. According to this acquaintance, the candidate was not even part of the projects they'd mentioned on the resume, and the ROI numbers were all made up. Turns out the project team had once given a demo to the candidate's team on how to use their ML product.
+
+When the panelist shared this information with others on the panel, the candidate was rejected and a feedback was sent to the HR saying the candidate had faked their work experience.
+
+This isn't the first time I've come across people ""plagiarizing"" (for the lack of a better word) others' project works as their's during interview and in resumes. But this incident was wild. But do you think a deserving and more eligible candidate misses an opportunity everytime a fake resume lands at your desk? Should HR do a better job filtering resumes?
+
+Edit 1: Some have asked if she knew the whole company. Obviously not, even though its not a big company. But the person she connected with knew about the project the candidate had mentioned in the resume. All she asked was whether the candidate was related to the project or not. Also, the candidate had already resigned from the company, signed NOC for background checks, and was a immediate joiner, which is one of the reasons why they were shortlisted by the HR. 
+
+Edit 2: My field of work requires good amount of domain knowledge, at least at the Staff/Senior role, who're supposed to lead a team. It's still a gamble nevertheless, irrespective of who is hired, and most hiring managers know it pretty well. They just like to derisk as much as they can so that the team does not suffer. As I said the candidate's interview was just like any other interview except for the fact that they got caught. Had they not gone overboard with exxagerating their  experience, the situation would be much different.","We hired a junior Analyst who leaned into data science at a Fortune 100 company. Incredibly bright but couldn't stick with an idea long enough to produce work product so we were starting a pip when they quit. 
+
+Three years later, they are a VP at a Fortune 10. I've been sent their resume by a few colleagues who had him in their hiring pools for feedback. There isn't an ounce of truth from our time together. It lists management of teams that didn't exist, projects the individual never worked on, experience the person never demonstrated etc.
+
+Yet it worked. This person had three jobs before getting the VP role but seems to be doing well for themselves.
+
+It's why both technical and behavioral interviews are important.","I’ve been in IT/data for 25+ years. From my anecdotal experience, your case is the norm and not an outlier. It’s human nature. 
+
+It’s why we have phone interviews and in-person interviews. 
+
+p.s. ROI numbers on resumes are the stupidest thing to happen in the last ten years.","I mean to be fair, many companies are also blatantly lying about their work culture, workload and other important facts. I guess it's all about navigating through the bullshit and lies in a interview process, which goes both ways. I always try to stay suspicious as a interviewer aswell as an interviewee."
+2024-05-13,779,Just came across this image on reddit in a different sub.,BRUH - But…!!,Looked really weird until the PHD. I guess that’s a thing people can do,"Well, it's 4 years later, how did things turn out?  I guess they went into industry?
+
+Edit: Yep, finance.  Not surprised.","Me with <3 GPA, that too from a low tier college and no work experience. 
+
+I'm never making it out of the hood with this one."
+2024-05-03,757,"Tech layoffs cross 70,000 in April 2024: Google, Apple, Intel, Amazon, and these companies cut hundreds of jobs",,I graduated in 2008. I had to do a non tech job for 2 years until the jobs came back. I’m making 200k now. You can bounce back.,"If you read the article, these are mostly jobs in sales and marketing. They might be tech companies, but not every job is a tech job.","To the uninitiated, those seeking ds jobs, this might sound like a bad thing but don't fret.
+
+This is standard procedure at large companies like this. 
+
+Keep pushing."
+2024-04-14,733,"If you mainly want to do Machine Learning, don't become a Data Scientist","I've been in this career for 6+ years and I can count on one hand the number of times that I have seriously considered building a machine learning model as a potential solution. And I'm far from the only one with a similar experience.
+
+Most ""data science"" problems don't require machine learning.
+
+Yet, there is SO MUCH content out there making students believe that they need to focus heavily on building their Machine Learning skills.
+
+When instead, they should focus more on building a strong foundation in statistics and probability (making inferences, designing experiments, etc..)
+
+If you are passionate about building and tuning machine learning models and want to do that for a living, then become a Machine Learning Engineer (or AI Engineer)
+
+Otherwise, make sure the Data Science jobs you are applying for explicitly state their need for building predictive models or similar, that way you avoid going in with unrealistic expectations.","The problem is that ""machine learning"" is the vaguest term in the world that encompasses everything from linear regression to ChatGPT.","My title is data scientist and honestly about 50-80% of my day is spent either using pytorch and prototyping, doing more large scale jobs on aws or preparing data so that I can then prototype on pytorch and then move toward a large scale job on hpc… however after joining this sub and reading the posts, i feel like im in a unique position.",Linear regressions are my bread and butter no matter how much I try to do something better. Interpretability and consistency are more important than accuracy in my field.
+2024-10-09,729,I created a 6-week SQL for data science roadmap as a public Github repo,"I created this roadmap to guide you through mastering SQL in about 6 weeks (or sooner if you have the time and are motivated) for free, focusing specifically on skills essential for aspiring Data Scientists (or Data Analysts)
+
+Each section points you to specific resources, mostly YouTube videos and articles, to help you learn each concept.
+
+[https://github.com/andresvourakis/free-6-week-sql-roadmap-data-science](https://github.com/andresvourakis/free-6-week-sql-roadmap-data-science)
+
+Btw, I’m a data scientist with 7 years of experience in tech. I’ve been working with SQL ever since I started my career.
+
+I hope this helps those of you just getting started or in need of refresher 🙏
+
+P.S. I’m creating a similar roadmap for Python, which hopefully will be ready in a couple of days","Nice. If you're open for feedback, I think adding some more written articles would be very helpful. I notice most weeks contain a lot of videos, sometimes it's just faster and easier to read something ;).",Thanks a lot! My SQL knowledge is scattered so I've been meaning to do a structured course.,commenting before that one guy comes in here plugging his sql course stuff
+2024-09-15,698,"My path into Data/Product Analytics in big tech (with salary progression), and my thoughts on how to nail a tech product analytics interview","Hey folks,
+
+I'm a Sr. Analytics Data Scientist at a large tech firm (not FAANG) and I conduct about \~3 interviews per week. I wanted to share my transition to data science in case it helps other folks, as well as share my advice for how to nail the product analytics interviews. I also want to raise awareness that Product Analytics is a very viable and lucrative data science path. I'm not going to get into the distinction between analytics and data science/machine learning here. Just know that I don't do any predictive modeling, and instead do primarily AB testing, causal inference, and dashboarding/reporting. I do want to make one thing clear: This advice is primarily applicable to analytics roles in tech. It is probably not applicable for ML or Applied Scientist roles, or for fields other than tech. Analytics roles can be very lucrative, and the barrier to entry is lower than that for Machine Learning roles. The bar for coding and math is relatively low (you basically only need to know SQL, undergraduate statistics, and maybe beginner/intermediate Python). For ML and Applied Scientist roles, the bar for coding and math is much higher. 
+
+Here is my path into analytics. Just FYI, I live in a HCOL city in the US.
+
+**Path to Data/Product Analytics**
+
+* 2014-2017 - Deloitte Consulting
+   * Role: Business Analyst, promoted to Consultant after 2 years
+   * Pay: Started at a base salary of $73k no bonus, ended at $89k no bonus.
+* 2017-2018: Non-FAANG tech company
+   * Role: Strategy Manager
+   * Pay: Base salary of $105k, 10% annual bonus. No equity
+* 2018-2020: Small start-up (\~300 people)
+   * Role: Data Analyst. At the previous non-FAANG tech company, I worked a lot with the data analytics team. I realized that I couldn't do my job as a ""Strategy Manager"" without the data team because without them, I couldn't get any data. At this point, I realized that I wanted to move into a data role.
+   * Pay: Base salary of $100k. No bonus, paper money equity. Ended at $115k.
+   * Other: To get this role, I studied SQL on the side.
+* 2020-2022: Mid-sized start-up in the logistics space (\~1000 people).
+   * Role: Business Intelligence Analyst II. Work was done using mainly SQL and Tableau
+   * Pay: Started at $100k base salary, ended at $150k through a series of one promotion to Data Scientist, Analytics and two ""market rate adjustments"". No bonus, paper equity.
+   * Also during this time, I completed a part time masters degree in Data Science. However, for ""analytics data science"" roles, in hindsight, the masters was unnecessary. The masters degree focused heavily on machine learning, but analytics roles in tech do very little ML.
+* 2022-current: Large tech company, not FAANG
+   * Role: Sr. Analytics Data Scientist
+   * Pay (RSUs numbers are based on the time I was given the RSUs): Started at $210k base salary with annual RSUs worth $110k. Total comp of $320k. Currently at $240k base salary, plus additional RSUs totaling to $270k per year. Total comp of $510k.
+   * I will mention that this comp is on the high end. I interviewed a bunch in 2022 and received 6 full-time offers for Sr. analytics roles and this was the second highest offer. The lowest was $185k base salary at a startup with paper equity.
+
+**How to pass tech analytics interviews**
+
+Unfortunately, I don’t have much advice on how to get an interview. What I’ll say is to emphasize the following skills on your resume:
+
+* SQL
+* AB testing
+* Using data to influence decisions
+* Building dashboards/reports
+
+And de-emphasize model building. I have worked with Sr. Analytics folks in big tech that don't even know what a model is. The only models I build are the occasional linear regression for inference purposes.
+
+Assuming you get the interview, here is my advice on how to pass an analytics interview in tech.
+
+* **You have to be able to pass the SQL screen**. My current company, as well as other large companies such as Meta and Amazon, literally only test SQL as for as technical coding goes. This is pass/fail. You have to pass this. We get so many candidates that look great on paper and all say they are expert in SQL, but can't pass the SQL screen. Grind SQL interview questions until you can answer easy questions in <4 minutes, medium questions in <5 minutes, and hard questions in <7 minutes. This should let you pass 95% of SQL interviews for tech analytics roles.
+* You will likely be asked some case study type questions. To pass this, you’ll likely need to know AB testing and have strong product sense, and maybe causal inference for senior/principal level roles. [This article by Interviewquery](https://www.interviewquery.com/p/data-science-case-study-interview-questions#data-analytics-case-study-questions) provides a lot of case question examples, although it doesn’t provide sample answers (I have no affiliation with Interviewquery). All of them are relevant for tech analytics role case interviews except the Modeling and Machine Learning section.
+
+**Final notes**  
+It's really that simple (although not easy). In the past 2.5 years, I passed 11 out of 12 SQL screens by grinding 10-20 SQL questions per day for 2 weeks. I also practiced a bunch of product sense case questions, brushed up on my AB testing, and learned common causal inference techniques. As a result, I landed 6 offers out of 8 final round interviews. Please note that my above advice is not necessarily what is needed to be successful in tech analytics. It is advice for how to pass the tech analytics interviews.
+
+If anybody is interested in learning more about tech product analytics, or wants help on passing the tech analytics interview, just DM me. I wrote up a guide on how to pass analytics interviews because a lot of my classmates had asked me for advice. I don't think the sub-rules allow me to link it though, so DM me and I'll send it to you. I also have a Youtube channel where I solve mock SQL interview questions live. Thanks, I hope this is helpful.
+
+  
+Edit: Too many DMs. If I didn't respond, the guide and Youtube channel are in my reddit profile. I do try and respond to everybody, sorry if I didn't respond.",Nice post. And nice salary too :),"I’m a product DS manager in big tech - just want to validate this is an excellent post for those interested in product data science. Nothing much to nitpick here at all, great job!!
+
+For product cases, I recommend checking out some product manager books. I find they help folks get the framing right and helps with some basic product sense","Thanks for sharing, this is really useful for someone like me trying to decide where to direct my career. One question, what is your eduction background?"
+2024-11-14,694,PSA: You don’t have to be elite to work in this field,If you want to that's fine. If you want to work at FAANG that's fine. But you don't have to. That's the top 10%. The other 90% of us still have jobs and we live outside of the Bay Area. I like my job but I don't grind outside of work hours. I do my 40-50 hours then I log off and live my life. I make a comfortable salary in a MCOL city. You can do the same and have a good life.,"Thank you. 
+
+I am starting to think I need to leave this sub. So many people on here are doing incredible things and most of my day is ad-hoc queries and reports. The post yesterday about ""data scientists who just do Jira tickets have no-one to blame but themselves"" really, really messed me up. I feel like I work hard and now the sub is saying I don't deserve my job title.
+
+I appreciate the different perspective","There are plenty of data scientists working at FAANG who aren't that great. Saying you are in the top 10% just because you're at a FAANG isn't an accurate statement. That said, I agree with you overall. There are tons of great data scientist jobs outside of FAANG.",This is great to hear honestly. I’m graduating in May with my masters in DS and really worried about the job side of things. Feels like some of these companies are looking for the moon during applications and it’s worrying
+2024-01-24,681,"Is it just me, or is matplotlib just a garbage fucking library?","With how amazing the python ecosystem is and how deeply integrated libraries are to everyday tasks, it always surprises me that the “main” plotting library in python is just so so bad.
+
+A lot of it is just confusing and doesn’t make sense, if you want to have anything other than the most basic chart.
+
+Not only that, the documentation is atrocious too. There are large learning curve for the library and an equally large learning curve for the documentation itself
+
+I would’ve hoped that someone can come up with something better (seaborn is only marginally better imo), but I guess this is what we’re stuck with","We rarely use matplotlib directly. If you use a library which uses matplotlib as a backend, then of course you have to deal with it a bit; but otherwise I strongly suggest to use plotly instead for your own visualizations.","If memory serves, matplotlib was essentially copied from the equivalent Matlab library because that was the most popular option at the time. They implemented a lot of things in the ""Matlab way"" to minimized transition costs which makes the interface awkward and non-Pythonic.
+
+It's an old library that has a lot of momentum and a lot of legacy users. But you don't have to use it. Most people I know have long switched to other options. It's slowly fading away as the more modern libraries take over.","Yup, I agree. You can create amazing plots with matplotlib, but it's not going to be a fun experience. Plotly is better, seaborn also helps but is still dependent on matplotlib for many things.
+
+I'm a Python guy, but ggplot2 is absolutely so much better to work with than any python plotting library."
+2024-04-15,681,WTF? I'm tired of this crap,"Yes, ""data professional"" means nothing so I shouldn't take this seriously.
+
+But if by chance it means ""data scientist""... why this people are purposely lying? You cannot be a data scientist ""without programming"". Plain and simple.
+
+Programming is not something ""that helps"" or that ""makes you a nerd"" (sic), it's basically the core job of a data scientist. Without programming, what do you do? Stare at the data? Attempting linear regression in Excel? Creating pie charts?
+
+Yes, the whole thing can be dismisses by the fact that ""data professional"" means nothing, so of course you don't need programming for a position that doesn't exists, but if she mean by chance ""data scientist"" than there's no way you can avoid programming.","Data professional could mean being a data entry clerk, or working as a data analyst using only Excel, and maybe a little bit of SQL. I wouldn't read too much into it.",I think this is just an accurate post. Data professional covers a broad range of jobs where the primary function is working with data. There are plenty of jobs under that umbrella that do not require programming. Analyst/entry/design. It doesn’t mean top tier data jobs don’t require programming. What a strange thing to rage about.,It feels like you posted this looking for a reason to be outraged.
+2024-03-22,673,"DS Salary is mainly determined by geography, not your skill level","I have built a model that predicts the salary of Data Scientists / ML Engineers based on 23,997 responses and 294 questions from a 2022 Kaggle Machine Learning & Data Science Survey.
+
+Below are the feature importances from LGBM.
+
+TL;DR: Country of residence is **an order of magnitude** more important than anything else (including your experience, job title or the industry you work in).
+
+Source: [https://jobs-in-data.com/salary/data-scientist-salary](https://jobs-in-data.com/salary/data-scientist-salary)
+
+
+
+https://preview.redd.it/b89q4likmupc1.png?width=1200&format=png&auto=webp&s=3e989d7cb71601e45cd3bea86802c0a8294e9e9d","Well, yeah.
+
+If a job exists in a country it tends to pay relative to the cost of living in that country, or at least relative to how much other jobs in that country pay.
+
+Also, no. You generally can't just work remotely for a US company and get the geographic pay difference. They'll want to pay you based on where they owe taxes on your income.","This applies to every job so it isn't a surprise. An accountant in the US will usually earn more than the same profession in Nigeria (to pick a random place). Also most people can't easily move countries. You might as well remove geography from the data, and maybe we get something more insightful out of this.","That's true for every job because cost of living and economic strength of a country determine average salary level.
+
+So what's the feature importance if we account for that and which countries do pay less/more for DS relative to their median salary?"
+2024-07-17,590,"I published a ""data scientist handbook"" as a public Github repo","I recently published a public Github repo with links to resources (e.g. books, YouTube channels, communities, etc..) you can use to learn Data Science, break into the job market, and stay relevant.  
+  
+Each category is limited to a maximum of 5 resources to ensure you get the most valuable and relevant resources out there, without getting overwhelmed by too many choices (which is a big problem when trying to learn online).  
+  
+Let me know your thoughts and ideas. I recently added a ""conferences"" section, but I'm probably still missing many important sections.  
+  
+[https://github.com/andresvourakis/data-scientist-handbook](https://github.com/andresvourakis/data-scientist-handbook)  
+  
+This was inspired by [Zach Wilson](https://www.linkedin.com/in/eczachly/) who created a ""Data Engineer Handbook"", but I tried to take it one step further. 
+
+Hopefully, this helps!",Absolute Gigachad🫡👍,It looks great! Thank you for taking the time to provide such a comprehensive list👏👏,nice job
+2024-02-06,587,Anyone elses company executives losing their shit over GenAI?,"The company I work for (large company serving millions of end-users), appear to have completely lost their minds over GenAI. It started quite well. They were interested, I was in a good position as being able to advise them. The CEO got to know me. The executives were asking my advice and we were coming up with some cool genuine use cases that had legs. However, now they are just trying to shoehorn gen AI wherever they can for the sake of the investors. They are not making rational decisions anymore. They aren't even asking me about it anymore. Some exec wakes up one day and has a crazy misguided idea about sticking gen AI somewhere and then asking junior (non DS) devs to build it without DS input. All the while, traditional ML is actually making the company money, projects are going well, but getting ignored. Does this sound familiar? Do the execs get over it and go back to traditional ML eventually, or do they go crazy and start sacking traditional data scientists in favour of hiring prompt engineers?","I work for a consulting company and it is madness.
+
+Managing Directors andcm managment consultants try to sell Gen AI capabilities although we don’t have anyone trained in it.
+
+for them it is “just build a model for next week as proof of concept”. this is all the hype these days, worst thing is that people who don’t understand the technology at all are the ones making decisions on it (tbf this has always been the case)
+
+I personally would love to work more on these projects, but I believe if company wants to go in that direction they should understand that they need to train staff in this space first. People don’t understand how long it takes to become somewhat competent in any technical discipline","Yeah, this is the phase on the “hype cycle” I like to call “irrational exuberance” when execs get super excited about a technology they don’t understand and then try to use it to solve every problem like a magic hammer. It happened with a bunch of other technologies like deep learning, blockchain and the metaverse. My recommendation is to express your concerns for unqualified people to develop these tools and then if they don’t listen to you, get out of the blast radius when it eventually fails.","Our CEO asked me whom I can recommend to host a prompting training... I told him not to believe everything he reads and that prompt trainers are the newest form of social media grifters and I'll put a training together myself, plus linked him to the relevant parts of the Azure Generative AI documentation. 
+
+Haven't heard from them since...."
+2024-01-24,574,New grad's job hunt in for a Data Analyst role in Canada,,"About me: 
+
+Double major in Applied Math + Economics, ~3.0 gpa, no internships, lots of relevant extracurriculars + tech club leadership positions with 3 projects in data analytics, offer from one of the big 5 banks in Canada in the Financial Intelligence Unit as a data analyst.
+
+Watch out for positions that offer you ""training"", they'll ask money from you. 🙄
+
+Edit: Some more information based on the questions below: 
+
+- I started applying around early December. I got a call for the role right after New Years.
+
+- I mainly used Linkedin to search for roles like Junior Data Analyst, Business Analyst, Risk Analyst
+
+- This market is very bad, usually a new grad with 0 YOE could get an interview that required 1-2 YOE, I heard absolutely nothing back from those positions
+
+- My projects:
+
+1. machine learning project that took used a very popular videogame API to fetch player data to be pipelined into a tensorflow neural network, to predict a winning team
+
+2. EDA + customer segmentation analysis on dataset on an ecommerce data, where I used SQL to aggregate data and then used that dataset in R to perform analysis. Showed results on PowerBI. 
+
+3. Fraud Detection on credit card data with kNN, improved classification with SMOTE technique. Displayed results and performance of the classification algorithm with Tableau.
+
+Other tips: 
+
+- try to pick up some really basic level of HTML + CSS, and make your own portfolio website with HTML templates and show off your projects. Presentation is half the battle. It doesn't need to look complicated, just make it nice and neat. I got my templates from here: https://html5up.net/
+
+- Try to make a project that is an ""end to end"" solution for something. 
+
+- show some flair in your projects by doing something that interests you (mine was videogames, project #1), it shows personality
+
+- one thing that the hiring manager said that stuck with me: ""I'd rather hire someone passionate with personality than someone who  looks great on paper but has no teamwork skills or social skills (all other things being equal)""",[removed],Hows the compensation for the big5 banks for data analyst?
+2024-04-06,563,I made my very first python library! It converts reddit posts to text format for feeding to LLM's!,"Hello everyone, I've been programming for about 4 years now and this is my first ever library that I created!
+
+## What My Project Does
+
+It's called Reddit2Text, and it converts a reddit post (and all its comments) into a single, clean, easy to copy/paste string.
+
+I often like to ask ChatGPT about reddit posts, but copying all the relevant information among a large amount of comments is difficult/impossible. I searched for a tool or library that would help me do this and was astonished to find no such thing! I took it into my own hands and decided to make it myself.
+
+## Target Audience
+
+This project is useable in its current state, and always looking for more feedback/features from the community!
+
+## Comparison
+
+There are no other similar alternatives AFAIK
+
+Here is the GitHub repo: [https://github.com/NFeruch/reddit2text](https://github.com/NFeruch/reddit2text)
+
+It's also available to download through pip/pypi :D
+
+Some basic features:
+
+1. Gathers the authors, upvotes, and text for the OP and every single comment
+2. Specify the max depth for how many comments you want
+3. Change the delimiter for the comment nesting
+
+Here is an example truncated output: [https://pastebin.com/mmHFJtcc](https://pastebin.com/mmHFJtcc)
+
+Under the hood, I relied heavily on the PRAW library (python reddit api wrapper) to do the actual interfacing with the Reddit API. I took it a step further though, by combining all these moving parts and raw outputs into something that's easily useable and very simple.
+
+Could you see yourself using something like this?","I think it's really cool that you did not stop after writing a script for yourself, but actually went through the trouble of turning it into a full blown library that's available on pip.
+
+That kind of experience and commitment to see things through to the end is really valuable, and will greatly help you in your future endeavors!","I've been coding close to 15 years now and never published a python library 😅
+
+Really cool project and a great milestone, be proud! 👏","Amazing work! And congrats on shipping your first python package. I feel like the best way for data scientists to learn software engineering stuff is doing exactly this.
+
+Some advice from a data scientist that has made many mistakes (and counting):
+
+\- Great that you've used setuptools because it will teach you the fundamentals of packaging python code. For your next project look at tools like [Poetry](https://python-poetry.org/). Makes your life a lot easier!
+
+\- [Pre-commit](https://pre-commit.com/) is your friend! It will help sense check your code for you whenever you make a commit. Here is a great tutorial: [https://www.youtube.com/watch?v=ObksvAZyWdo](https://www.youtube.com/watch?v=ObksvAZyWdo). I also highly recommend using mypy, a static type checker that will catch nasty bugs for you before they become a problem.
+
+\- Think about how you could test the code with something like pytest. How could you mock up the Reddit API? And check out things like Github workflows, which will run the tests for you when you push a new release and even package it up and push it to pypi.
+
+The above three are some of the first things I teach junior DS's and it usually results in cleaner code, less development time, and happier teams. 
+
+Keep up the great work! I can't wait to see what you build next."
+2024-03-25,554,Name & Shame: Carlyle Group Investment Data Science,"I think we're due for a name & shame! Sharing my experience in case it's helpful for future applicants.
+
+# Company & Role
+
+The Carlyle Group is a Private Equity mega-fund. They essentially buy and flip companies like a real estate investor buys and flips houses. They've recently (in the past few years) spun up a data science org. My understanding is that the responsibilities of this role would entail assisting the deal team in commercial due diligences of prospective investments, assisting in portfolio operations and consulting on advanced analytics for the portfolio companies, as well as company wide data science initiatives. My impression was that this role would not be very involved in deal sourcing.
+
+# My Background
+
+* FAANG Senior DS
+* Worked in management consulting in the past - primarily as a data science consultant for Silicon Valley tech companies but also did a commercial due diligence project with our M&A practice as a DS consultant
+* Ivy League masters in CS / Top 20 undergrad
+
+# Application Process & Experience
+
+* I first cold applied online
+* After a short period of time I received an email from a Carlyle recruiter with a link to a 2 hour Hackerrank exam. I did not first receive any introductory call or even an introductory email - just an email with a URL to Hackerrank.
+* I decided to take the exam. It consisted of:
+   * One SQL (medium / window functions)
+   * One Python (leetcode easy)
+   * Discrete probability (e.g. probability of making a full house if you randomly draw 5 cards from a standard deck)
+   * Domain specific data science questions (e.g. how would you apply data science to this private equity problem)
+   * Overall I felt comfortable with all aspects of the exam and felt that it was well within my wheelhouse
+* After completing the exam I sent a note to the recruiter. They scheduled a call with the ""senior recruiter"" for end of week
+* The call with senior recruiter was fairly standard and covered the nature of the team, responsibilities of the role, and my background. I thought the call went well and was under the impression that I'd be moving forward in the process  (though I've learned never to take what recruiters say at face value)
+* At the end of the call the senior recruiter asked if I had taken the Hackerrank exam yet. I was a bit surprised that they did not already know the answer to that question.
+* After exactly one week of radio silence since the initial call, I emailed the first recruiter to let them know that I had seen some progress in my other searches (true) and asked if my application was still in consideration. I did not receive a response to this email.
+* I waited one more week (two weeks since the initial call and about three weeks since I took the exam) and emailed the senior recruiter for a status update. I didn't receive a response to this email either but will edit this post if they ever do respond.
+
+# Conclusion
+
+* At this point I've concluded that I've been ghosted. I can only speculate as to why. I'm leaning towards them just being highly disorganized.
+* For future applicants I strongly, strongly advise not taking their HackerRank exam unless you don't mind having your time wasted. I'm willing to bet nobody at Carlyle even looked at my test responses.
+
+\*\*EDIT\*\*
+
+It seems a lot of you think that ghosting is professionally acceptable. If you're investing your time, the bare minimum is a courtesy email to let you know you won't be moving forward in the process. That's actually table stakes. Apologies if you were expecting juicier drama!","This totally sucks and I think it’s a really sad reflection on the state of DS job searching that our immediate reaction to this is, “You’re overreacting. This is the baseline for job searching now.”","We don't test at that level of rigor until the end of the process, not the beginning. And we are careful about promising detailed feedback and coaching on the test whether or not they are hired, because we know it's a real investment of time and effort.
+
+This is awful. And no, ghosting after you've taken that kind of test AND interviewed is not acceptable behavior.","Shaming a company for ghosting an applicant?  I guess that's fine but I was hoping for something juicy and corrupt behind the scenes, not something that is super common in the industry."
+2024-08-02,542,I’m about to quit this job.,"I’m a data analyst and this job pays well, is in a nice office the people are nice. But my boss is so hard to work with. He has these unrealistic expectations and when I present him an analysis he says it’s wrong and he’ll do it himself. He’ll do it and it’ll be exactly like mine. He then tells me to ask him questions if I’m lost, when I do ask it’s met with “just google it” or “I don’t have time to explain “. And then he’ll hound me for an hour with irrelevant questions. Like what am I supposed to be, an oracle?",Nothing ruins your job more than having a bad boss.,"There is an old saying that people don’t quit jobs, they quit bosses. I’m sorry you have a hard time with your boss. That sucks. Below is my recommendation based on how I’ve navigated similar circumstances. My boss was eventually rolled off of my work onto other work. 
+
+
+Here is how I’d play it: set up time for a check in. Acknowledge that your work is not always exactly what your boss wants, and request **actionable** feedback. Ask questions such as “How can I better understand your expectations?” Or “Is there something you feel I’m consistently missing?” And **write down the answers.**
+
+Then you follow up with an email describing everything you heard. Thank your boss for the feedback and commit to implementing it. End it with “please correct me if I’ve misunderstood anything you’ve said.”
+
+You now have documented evidence of the feedback. This is your safety net and it’s a way to “pin” your boss on a set of requirements. You can refer back to this feedback as you work. If your boss continues to change expectations, then you can find time with a common supervisor (your boss’ boss) and describe the issues. With the written feedback in-hand, you have documentation and support. It’s CYA.","Ngl, I was waiting for a ""the trouble is, I'm self-employed"" punchline."
+2024-01-26,521,What is the dumbest thing you have seen in data science?,"What are the dumbest things that I have ever seen in data science is someone who created this elaborate Tableau dashboard that took months to create, tons of calculated fields and crazy logic, for a director who asked that the data scientist on the project then create a python script that will take pictures of the charts in the dashboard, and send them out weekly in an email. This was all automated. Like, I was shocked that anyone would be doing something so silly, and ridiculous. You have someone create an entire dashboard for months, and you can't even be bothered to look at it? You just want screenshots of it in your email, wasting tons of space, tons of query time, because you're too lazy to look at a freaking dashboard? 
+
+
+What is the dumbest thing you guys have seen?","I had a coworker on a team I worked on come back with a 99% accurate model. It nearly went into production but I was curious and took a look at the code. 
+
+Turns out he trained on the test data and ran it for 500 epocs. It was an overfit mess.","Company spent $2M on a vendor to solve a regression forcasting problem. Vendor couldn't solve the problem so they converted it into a classification problem of more than 2 or less than 2. It was always more than 2, you didn't need a model for that. Vendor said they got great accuracy and no one paying the bill undersood enough to question it.",Building elaborate dashboards only to have coworkers asking for excel exports.
+2024-05-23,525,"Hot Take: ""Data are"" is grammatically incorrect even if the guide books say it's right.","Water is wet.
+
+There's a lot of water out there in the world, but we don't say ""water are wet"". Why? Because water is an uncountable noun, and when a noun in uncountable, we don't use plural verbs like ""are"".
+
+How many datas do you have?
+
+Do you have five datas?
+
+Did you have ten datas?
+
+No. You have might have five data *points*, but the word ""data"" is uncountable. 
+
+""Data are"" has always instinctively sounded stupid, and it's for a reason. It's because mathematicians came up with it instead of English majors that actually understand grammar.
+
+Thank you for attending my TED Talk.",Your perspective on this issue will be largely determined by whether you are a data scientist or a datum scientist.,"One datum, two data
+One Visum, two Visa
+
+Same etymology and both singular forms have gotten rare in English. But it doesn't really matter which is correct, language evolved naturally and I suspect data as singular noun will become dominant, similar to how an American has a visa, not a visum, although in this case the plural form still exists as a distinct form","Don't really care about the technicality of it, but ""data are"" sounds stupid, so it's ""data is"" for me."
+2024-01-25,511,"798 applications later, I got a job.",,Was laid off mid-'23. 8yoe. It was rough. Turned down an offer I should have accepted. Accepted an offer and it was a shit show so I left knowing I had another offer. Really like where I'm at now.,Did your job start from referral or non-referral,What were the shitshows so at least we know to steer clear without getting yourself in trouble
+2024-01-01,508,"5 years of r/datascience salaries, broken down by YOE, degree, and more",,"I know they say not to do a PhD for salary/corporate advancement, but this visualization makes you second guess.","This was fun to make - it's been a while since I've hand assembled data.
+
+Notes on cleaning/processing:
+
+* I inflation adjusted 2019-2022 using June dollars values to June 2023 (1.191x, 1.183x, 1.123x, 1.030x).
+* 3 cases with TC below $30k and above $1.5 million were removed.
+* Anyone reporting hourly wages was not included (hard to say how many hours they worked in a year). People reporting monthly earnings are included at 12x.
+* 2 cases with >25 YOE were removed.
+* Anyone starting a job in the future (or less than 6 months in) is coded at 0.5 YOE, mostly just to make the plotting easier.
+* I included prior experience unrelated to data science, but excluded part-time experience and postdocs.
+* Tech and Fintech cover roughly half of the salaries. The other half is somewhat equally split between finance, healthcare, and public sector work - each one individually is too small to plot with YOE, so I lumped everything together.
+* If YOE is unclear, I exclude tenures with no duration given (some time as an analyst). If someone says ""x-y years"", I take the average of x and y rounded to 0.5 years.
+* If reported TC is a range, I assume the mid point of the range.
+* Only fully completed degrees count (e.g. 'Master's graduating next summer' = Bachelor's.",Your numbers look pretty reasonable given my salary and the ranges I see.
+2024-04-04,494,"Almost 1100 jobs over the past year or so… zero call back or interviews, is the market really that bad??",,"The market is rough these days, you have to compete with data scientists who know how to take a screenshot.","need to see your CV to tell if this is the current market problem or is it your marketability problem.
+
+Market isn’t great now, but my spidey sense is saying this is not markets fault entirely",I think LinkedIn job applications is a sham
+2024-02-02,462,It's tough out there but sometimes you get lucky!,Been grinding LeetCode+LinkedIn for almost a month and it just paid off!,"Lol at “scam?” 
+
+Congrats!",can you share some details on the scams?,Great job! But it’s not only luck if you worked hard for it. You deserve it
+2024-06-19,448,Rant: ML interviews just seem ridiculous these days and are all over the place,"I'm an MLE and interviewing for new jobs these days, and I'm so tired of ML interviews, man. They are just increasingly getting ridiculous and they are all over the place. There's just so much to prepare and know, including DSA, Python/SQL knowledge, system design (both engineering and ML sys design), ML concepts, stats, ""product sense"", etc. Some roles even want you to know DevOps technologies on top of all of this. I feel just so burnt out. It doesn't help that like half of the applicant pool has a master's or a PhD so it is a super competitive pool to begin with.
+
+I am legit thinking of just quitting ML roles altogether and stick to data engineering, data infra/platform type of roles. I always preferred the engineering side more than the stats/ML side anyways, and if it's this stressful and difficult every time I have to change employers, I am not sure if it's even worth it anymore. I am not opposed to interview prepping but at least if I can focus on one or two things, it's not too bad, rather than having to know how to explain some ML theoretical concept on Transformers (as an example) on top of everything else.
+
+Thanks for reading. I apologize for the rant, but I just had to get it off my chest and hopefully others don't feel as alone when dealing with a similar frustration.","Forget ML, they want all this shit even for a Mid/Senior DS role 🤦🏻‍♂️","Honestly, interviewing today feels like this: 
+
+“OK… now recite verbatim page 431 from Cassella  and Berger. Alright… now code a decision tree from scratch. Nice… here is a BFS medium problem, you have five minutes. Perfect… lets finish with coding up cross entropy loss”","I'm currently interviewing for Sr. ML roles
+
+the last spot I interviewed had a sort of generic ""ML fundamentals"" style interview -- i.e. you'll be asked some things about ML techniques and describe a project you worked on. 
+
+entire interview was maybe 55 minutes, around 45 of which I spent going over a huge project I completed at my last job -- me and the interviewer had a great conversation (even he said so!). he then pauses me at the end and asks a question about how logistic regression works. 
+
+note: I did not express any sort of meaningful devotion to logistic regression in my discussion; I mentioned that I had used it before to get a base level of performance but beyond that it's just not something I'm using often (I also cannot remember the last time a logistic regression was put into production... but I digress). 
+
+I answer his question by going a bit into what the parameters mean, when you'd use logistic regression, etc. I admit I didn't give him anything particularly detailed but, remember, I had just spent 45 minutes talking about a project that *did not use logistic regression*; my mind was tired from being 'on'.
+
+I leave the interview feeling pretty great! like the interviewer ultimately said in his feedback (which the recruiter summarized and shared with me), it was a good chat and he was impressed with my knowledge and skills!
+
+... except I didn't pass the interview. 
+
+why? because I didn't highlight that logistic regression can be/is optimized using gradient descent. 
+
+I wish I was kidding, but I'm not. I was (and still am, honestly) pretty irked by the situation. it gave big 'rote memorization is key!' energy. 
+
+note, I'm not mad at them for asking me the question; it wasn't some bullshit 'gotcha!' style question/brain teaser that were so popular back in the day. my issue is that, if the entire interview is going to revolve around whether or not I answer some (in my mind, inane) question about logistic regression -- *regardless* of what my project was and *regardless* of the knowledge I demonstrated elsewhere -- just fucking ask that question at the start and end the interview early if the person doesn't answer it 'correctly'! do you know how shitty it feels to spend 45 minutes highlighting something you've done only to, in the span of 3-5 minutes, 'fail' some kind of test? not great, Bob. not great. 
+
+I'd also hope that, in this day and age, people would realize that just because someone doesn't offer up some phrase/concept when you ask them a question doesn't mean they don't know anything about it. I could've talked the guy's ears off about gradient descent had I known that's the direction he was looking but instead he just kind of nodded and agreed with what I said about logistic regression and went from there. 
+
+now, maybe there were some other reasons the interviewer provided (that weren't submitted with the recruiter-summarized feedback) as to not passing me. if that's the case, well... it would have been good to know so I could modify how I describe my projects going forward."
+2024-06-19,448,Nvidia became the largest public company in the world - is Data Science the biggest hype in history?,,Every DS job is hype except mine. Mine is mission critical.,"Yes, but it’s boosted by the fact that so many leaders and execs in the business world don’t know what AI even is.
+
+I’ve seen so many execs thinking they’re talking about AI but they’re really just talking statistical modeling or automation.  They just label any unseen algo or process as AI.","GenAI specifically, not general data science. But I also think there’s an argument to be made that we’re past the peak of inflated expectations and on the downslope. If gpt5 flops (and by flop I mean just a small incremental improvement over gpt4) I think we’ll see a pretty rapid acceleration of disillusionment."
+2024-01-22,413,Does anyone know of any good Titanic datasets?,"I’ve been looking for datasets related to the titanic, particularly whether certain passengers were more likely to survive or not. 
+
+Anyone know of anything out there for this?","Sorry, best I can do is Iris flowers data set.","Sounds interesting! Way better than my job, which is trying to sort out these damned flowers according to their sepal widths.",This one dataset will make you irresistible to employers.
+2024-05-25,404,Data scientists don’t really seem to be scientists,"Outside of a few firms / research divisions of large tech companies, most data scientists are engineers or business people. Indeed, if you look at what people talk about as most important skills for data scientists on this sub, it’s usually business knowledge and soft skills, not very different from what’s needed from consultants.
+
+Everyone on this sub downplays the importance of math and rigorous coursework, as do recruiters, and the only thing that matters is work experience. I do wonder when datascience will be completely inundated with MBAs then, who have soft skills in spades and can probably learn the basic technical skills on their own anyway. Do real scientists even have a comparative advantage here? 
+
+",Wait until you hear about software engineers,Don’t get into stupid ontology debates with random people on the internet,"I don‘t think your Statement is  controversial at all, especially since data scientists become more and more focused on swe skills since people have realised that a bunch of overpaid model builders and notebook scramblers do not add business value as long as they cannot put anything into production.
+
+People will argue that they do science because they use “the scientific method” but this highlights more the incomplete understanding of stem graduates what science really is. You analyse, you pick a solution, you test its quality and put it into production. In my book this is engineering, not science. But since the title “data engineer” is already preoccupied with a different set of tasks and skills we now have to roll with the term “data scientist”."
+2024-08-18,401,"Plenty of Data science jobs in the MLS, NHL, NFL including internships
+","Hey guys,
+
+I'm constantly checking for jobs in the sports and gaming analytics industry. I've [posted recently in this community](https://www.reddit.com/r/datascience/comments/1d8we8v/comment/l7dafaf/) and had some good comments.
+
+I run [www.sportsjobs.online](http://www.sportsjobs.online/), a job board in that niche. I scan daily dozens of teams and companies.
+
+In the last week multiple interesting opportunities appeared.  You need to be fast to catch them.
+
+Here is a summary with some but there are more for Dallas Mavericks, Houston Rockets, LA Clippers, Minnesota Wild, Philadelphia Eagles, MLB, etc.. including more internships.
+
+* [Data Analyst (Analysis & Technical Insight) @ The FA](https://www.sportsjobs.online/jobs/recBzUR9pgkbC1u4G) (England football/soccer)
+* [Software Engineer - Formula1 @ McLaren Racing](https://www.sportsjobs.online/jobs/recjuuxVv0XBbTOSV)
+* [Business Intelligence Coordinator, Partnerships @ Phoenix Suns](https://www.sportsjobs.online/jobs/recyO69G2QeHueauy)
+* [Data Steward (Part-TIme) @ Tennessee Titans](https://www.sportsjobs.online/jobs/rec4iHQkqXjhgLAFr)
+* [Data Scientist @ Washington Wizards](https://www.sportsjobs.online/jobs/recAZCA5Nhik1Uva1)
+* [Business Analyst - NHL](https://www.sportsjobs.online/jobs/recNJSDVsCAfxzhg7)
+* [Senior Data & Strategy Analyst - Formula1](https://www.sportsjobs.online/jobs/rec5ykh93VVj770nM)
+* [Data Scientist (all levels) @ Kaizen Gaming](https://www.sportsjobs.online/jobs/recXom0ua3BepFbmv)
+* [Data Scientist @ Zelus Analytics](https://www.sportsjobs.online/jobs/reciVhPXmNSYSiYCY)
+* [Data Analytics Internship](https://www.sportsjobs.online/jobs/rec40thoGRkTAmvzb)
+
+In the last month I added around 200 jobs:
+
+There are multiple more jobs related to data science, engineering and analytics in the job board.
+
+
+
+I've created also a [reddit community](https://www.reddit.com/r/sports_jobs/) where I post recurrently the openings if that's easier to check for you.
+
+I hope this helps someone!","Lol at 29 hours for the Titans. Like c'mon, can't afford benefits!","As someone who wants people to find the jobs they’re passionate about, this is great to see. 
+
+As someone who’s applied to more than on of the jobs posted, please no one else apply.",You are one of the most positive forces in this community right now. Not looking myself currently but awesome that this exists. Salute.
+2024-01-22,384,I just realized i dont know python,"For a while I was thinking that i am fairly good at it.  I work as DS and the people I work with are not python masters too. This led me belive I am quite good at it.  I follow the standards and read design patterns as well as clean code.
+
+Today i saw a job ad on Linkedin and decide to apply it.  They gave me 30 python questions (not algorithms) and i manage to do answer 2 of them.
+
+My self perception shuttered and i feel like i am missing a lot.  I have couple of projects i am working on and therefore not much time for enjoying life.  How much i should sacrifice more ?  I know i can learn a lot if i want to . But I am gonna be 30 years old tomorrow and I dont know how much more i should grind.
+
+I also miss a lot on data engineering and statistics. It is too much to learn.  But on the other hand if i quit my job i might not find a new one.
+
+Edit: I added some questions here.  
+
+First image is about finding the correct statement. Second image another question.
+
+https://preview.redd.it/eutfjzpn72ec1.png?width=1246&format=png&auto=webp&s=d14c6c62be94899edeb04252cc025bf3a82e1472
+
+https://preview.redd.it/9hbqoypn72ec1.png?width=1244&format=png&auto=webp&s=5b3233e3826f53eac0835598a02e245f7892eca4
+
+&#x200B;","Programmer for 20 years.
+
+1. I have used ALL of these before.
+2. But I don't remember which objects return which objects and exactly which methods names they have
+3. I dynamically re-acquaint myself with documentation as I need components -- often takes less than 30 seconds to find what I need.
+
+Would probably be unfair to demand someone know all of the python standard library methods and return objects.
+
+(I still think people should be able to talk about this stuff above in a pseudocode manner without knowing the right object names/methods.)","None of us know even 10% of the things that are useful for a data scientist. I so frequently feel like I am lacking in so many different departments. I used to do more software engineering oriented work and knew C# and Java pretty reliably, and these days I feel like the only programming I'm competent in is the slice of python that we use for statistical testing. 
+
+It's good to be constantly learning new things and refreshing the old things. Try to spend a little bit of time doing that every day - not a lot, just 15-30 minutes. Maybe find a project that interests you that you can work on in your free time. But don't make yourself feel bad for not knowing something, and don't make any rash decisions because you don't know as much as some peer or other.","Do you have an example of some of the questions you missed? It is hard to say if you should be worried or if the interviewer just googled 'python software dev questions' and threw them all on the interview. 
+
+You can get pretty damn far in data science without being a Python Wizard."
+2024-09-25,385,Feeling like I do not deserve the new data scientist position,"
+I am a self-taught analyst with no coding background. I do know a little bit of Python and SQL but that's about it and I am in the process of improving my programming skills. I am hired because of my background as a researcher and analyst at a pharmaceutical company. I am officially one month into this role as the sole data scientist at an ecommerce company and I am riddled with anxiety. My manager just asked me to give him a proposal for a problem and I have no clue on the solution for it. One of my colleagues who is the subject matter expert has a background in coding and is extremely qualified to be solving this problem instead of me, in which he mentioned to me that he could've handled this project. This gives me serious anxiety as I am afraid that whatever I am proposing will not be good enough as I do not have enough expertise on the matter and my programming skills are subpar. I don't know what to do, my confidence is tanking and I am afraid I'll get put on a PIP and eventually lose my job. Any advice is appreciated.","“Deserve ain’t got nothing to do with it”
+
+—Unforgiven",I feel like 70% of a project is managing stakeholder expectations. The coding stuff for the most part is straightforward and solvable. The hard part is showing the value to others,"Ask that colleague with the right background to collaborate with you on this project — you will learn a ton. Don’t let the worry that you’ll be “found out” stop you from doing a good job, which includes collaborating with others."
+2024-09-20,384,Can you cancel the interview with a candidate if you are 90% sure they are lying on their cv?,"Have an interview with a candidate, i am absolutely positive the person is lying and is straight up making up the role that they have.
+
+Their achievements are perfect and identical to the job posting but their linkedin job title is completely unrelated to the role and responsibilities that they have on the application. We are talking marketing analytics vs risk modeling. 
+
+Is it normal to cancel the interview before it even happens?
+
+Also i worked with the employer and the person claims projects but these projects literally span 2 different departments and I actually know the people in there.
+
+
+Edit: further clarify, the person is claiming the achievements of  3-4 departments. Very high level but clearly has nothing to show with actual skills specific to the job. My problem is the person lying on the 
+application.
+
+My problem is them not being ethical.
+
+Edit 2: it gets even worse, person claims they are a leading expert and actually teaches the specific job that we do in university. I looked him up in the university, the person does not teach any courses related at all.  I am 100% sure they are lying no way another easily verifiable thing is a lie. Especially when its 5+ years. 
+","That or just after introductions immediately jump into a few technical questions to get your answer. Should just be 15 minutes of your time if done properly and not take too much of your time.
+
+When we're hiring and I see a perfect resume, I think it just means they tailored it to the job description which is basically what some feel they have to do to even get a screen call let alone an interview. Always have to ask thoughtful questions, technical or not.","When hiring my last MLE, 2 interviews out of about 8 candidates were scams. Someone would show up, speak very high level with a lot of buzzwords. It was obvious they had people behind the monitor looking things up. Called each on their resumes not matching their LinkedIn. One guy hung up immediately but the other tried to lie his way out of it lol. He eventually gave up too.
+
+Could be a similar situation for you. I would take the call for the entertainment value alone haha","I have worked at my current company for so long that my achievements span multiple departments! It doesn’t hurt to test his knowledge in the interview. You never know when you uncover gems. 
+
+May be a dud, then end the interview early."
+2024-12-18,377,"I built a free job board that uses ML to find you ML jobs
+","**Link:** [**https://www.filtrjobs.com/**](https://www.filtrjobs.com/)
+
+I tried 10+ job boards and was frustrated with irrelevant postings relying on keyword matching -- so i built my own for fun
+
+I'm doing a semantic search with your jobs against embeddings of job postings prioritizing things like working on similar problems/domains
+
+The job board fetches postings daily for ML and SWE roles in the US.
+
+It's **100% free with no ads** for ever as my infra costs are $0
+
+I've been through the job search and I know its so brutal, so feel free to DM and I'm happy to give advice on your job search
+
+My resources to run for free:
+
+* free 5GB postgres via [aiven.io](http://aiven.io/)
+* free LLM from [galadriel.com](http://galadriel.com) (free 4M tokens of llama 70B a day)
+* free hosting via heroku (24 months for free from [github student perks](https://www.heroku.com/github-students))
+* free cerebras LLM parsing (using llama 3.3 70B which runs in half a second - 20x faster than gpt 4o mini)
+* Using posthog and sentry for monitoring (both with generous free tiers)","That’s really cool fr, a completely free and ad-free using clever resource hacks is super impressive. This feels like a genuinely helpful project. Great work","Very cool project, +100000 bonus points for the dark mode button! I am curious where you’re getting the job postings. Is there some API you’re using or are you scraping them?","Other helpful tips to build large scale projects with LLMs:
+
+while openai has structured JSON outputs, Open Source models dont. I'm using json repair library (https://github.com/mangiucugna/json\_repair) to automatically repair broken JSON. works so well!
+
+gemini has a really generous free tier of 1500 queries per day
+
+you can get free embeddings from [jina.ai](http://jina.ai)
+
+modal has $30/mo (no credit card) of free GPU/CPU usage for training/modeling/inference
+
+groq (2nd fastest LLM inference like 10x faster than oai) gives 1M free tokens a day no credit card
+
+Using v0 to design frontend components"
+2024-03-07,375,I need to show how grateful I am to this sub,"Thanks you guys fpr every single book recommendation, for every single career advice.
+
+I took your recommendations seriously, studied the books you told me to study, and studied other videos on my own, learning everything I can learn on my own.
+
+Then I took the advice someone here told is to talk to someone internally in the data science team, turns out, they were impressed by the scope of the projects I worked on for a sales analyst and how I improved everything data-related in the department and the lead told me once I am ready (I still have a probability course to finish and recap hands on ML) and I will be up for a transfer.
+
+I will be a junior DS in 5 or 6 months time after being an analyst for 2 years (I started when I was 20) and it's all you guys, so, thanks. 
+
+Edit: here's everything:
+
+I started when I was 18 years old, in something that I never knew it would be my gate to this job: a sales agent. Been so for a whole year. This gave me a lot of business context, how a manager leads people under him, and how his manager looks at his performance and understood something about the hierarchical behavior of companies. 
+Then, I left the job after a year, now it's the pandemic, I spent it leqrning Excel and basic statistics, all on YouTube.
+
+Moving forward to when I was 20, I had no idea a data analyst is even a title, and got a job as an accountant at a small workshop, with college going on, and I was studying business administration and statistics.
+The job was never an accountant or have anything to do with accounting, my manager at the time was a very smart guy, working with pen and paper as his ledger, then I introduced Excel, he was all in for it, I started creating tables for our sales and inventory and customers and places we work in.
+
+He started asking questions, you said last month we made 40K, how come we make 45 this month? I started digging into our data unknowingly doing analysis.
+
+His brother was a regular visitor, I learned that he is the head of data at a big startup in our country, saw what I did, kept giving me tasks and I answer with Excel.
+
+Then, he gave me a course that I highly recommend about Excel: power tools in Excel, you can find sources on YouTube for it a lot (power query, power pivot and data modeling). I started applying DAX, and here comes my first book [Dax Guide](https://www.google.com.eg/books/edition/_/dtr8oQEACAAJ?hl=en&sa=X&ved=2ahUKEwiQo4eZ8OKEAxUXgP0HHXfgDTIQ7_IDKAB6BAgPEAM).
+
+Then I started my LinkedIn journey, showing Excel and powerBI dashboards and applying to jobs, in data analysis, really that's all you need, business context, some technical tools to help you dig into the data and answer questions.
+
+Then, I started reading about data science, how statistics is important and how much I liked it in college, here goes the second book, [Naked Statistics](https://www.amazon.com/Naked-Statistics-Stripping-Dread-Data-ebook/dp/B007Q6XLF2).
+Here I learned to think with stats a bit.
+
+Then, I found that I lack implementation to a lot of concepts to statistics, people recommended python for me, here there were two sources for me to learn from, YouTube courses got me up and running into how to write simple code in python and understand the syntax.
+
+Later, DataCamp had tracks, I finished the Data Analyst with python and another one data analyst with SQL. This helped me BIG time in knowing where to go next. 
+
+Note: I was doing all of that while working and being in college.
+
+The DataCamp course had great courses about statistics and probability and simulation. While also practicing SQL, I got really good with it.
+
+Now, got a job as a junior sales ops analyst (my role now). I got lucky, working on real problems and practicing what I learn.
+
+Then started moving back to books, but I lacked problem solving mindset, read these books: [Stop Guessing](https://www.amazon.com/Stop-Guessing-Behaviors-Problem-Solvers/dp/162656986X) and[Lean Analytics](https://leananalyticsbook.com/).
+
+This helped me big time understand how my work affects the company. 
+
+Now it's time to show your work to stakeholders, I read this book: [Storytelling with data](https://leananalyticsbook.com/).
+
+It's time to go back to the details of my job, It was all querying on metabase, an open source BI tool.
+
+I was responsible for giving agents retailers to visit, so, Every morning, we are supposed to apply filters on our data (last order date, last visit date and some other features ) and tell the agent, visit 20 of those retailers and go home. I was doing all of that in an automated fashion with power query, creating automated pipelines was my passion in Excel. All I had to do was give it an updated file from our database, refresh the pipeline, take the new file, dump it into our system.
+
+They do visit 20 retailers, but the problem reached the tech team, the data was too much to handle, requiring us to give a smaller set of retailers for the agents, specifically 40 retailers.
+
+But how do we guarantee they are close to each other? Here come my first interaction with adata scientist.
+
+I did all what I did in Excel but in python using pandas and then reached the point where I don't know how to give clusters.
+
+He took my jupyter notebook, gave it to us back with the solution to our problem, with something I was not familiar with at the time, Kmeans constrained.
+Which took only longitude, latitude gave each agent his route of 40 retailers.
+
+I started taking notes from his improvements to my code and asked him, what did you do?
+
+He told my my code was fine, but you used a lot of custom functions on operations that can be vectorized, I asked for a book recommendation about vectorized operations in pandas here, the guys recommended this [Data Wrangling in python book](https://www.amazon.com/Data-Wrangling-Python-Tools-Easier/dp/1491948817).
+
+After that book, I was obsessed with data automation in python using pandas and numpy only.
+
+I got also obsessed with vectorizing any operation in our code base, read something pandas specific now: [Effective Pandas](https://www.amazon.com/Effective-Pandas-Patterns-Manipulation-Treading/dp/B09MYXXSFM).
+
+Then, it was the part where he interacted with our system API.
+
+Since all our company data scientists and swes have access to snowflake and live databases, we, analysts, had access to only metabase.
+
+I saw this as an opportunity to get known!
+
+I wrote two functions used by our entire company, ret_metabase and interact_with_google_sheets
+The first one connects to the API endpoint and then takes your credintials and the makes a session ID and gets your card ID string response in json and I convert it to a dataframe. The second requires an Api key, thenenables tge user to do anything with a google sheet, remove data set with a dataframe get data asa dataframe append on data filter views really anything in one function.
+How did I learn to do all of that? A course on youtube , just type API development in python amd a book about data structures, [Grokking Algorithms](https://www.amazon.com/Effective-Pandas-Patterns-Manipulation-Treading/dp/B09MYXXSFM). This helped big time in optimizing my code performance and writing cleaner code.
+
+I got known and these functions are in the companies library now and people use it all the time. And I even left funny comments in the documentation and Everything.
+
+The kmeans thing got me really interested in machine learning and here's the first book you guys recommended: [ISLR](https://www.statlearning.com/).
+
+It was really hard for me at first because I had not been introduced properly to those three topics:
+1- linear algebra
+2- calculus
+3- probability and statistics
+I took [Jon Krohn's live lessions](https://github.com/jonkrohn/ML-foundations) it's free on YouTube.
+
+But those three were later taken (started linear algebra in November 23).
+
+So I struggled back then and here, another book was suggested: Hands-on ML.
+
+I finished it and was really fucking hyped to apply the stuff I learned directly into my job, even without my manager permissions.
+
+But that was not enough, I did not know what I should do to impact our compqny, what is data science?
+
+I read this book: [Data science with business, what you need to know about DS](https://www.amazon.com/Data-Science-Business-Data-Analytic-Thinking/dp/1449361323)
+
+First thing I dod after understanding what kmeans is, improved our routes clustering function by standerdizing the scales of the long, lat, giving it another column ( retailer rank) that rankstarts at the maximum value the longitude and decays linearly from 31 to 30 (longitude here is from 30 to 31), I used linspace and select in numpy here to give retailers ranks. This rank was business objective (give 31 toretailers with high conversion and then 30.9 to retailers with monotonically decreasing nmv to make them order back and so on...) Any other retailer takes a zero in his face. This helped in giving optimized distance to retailers we really need to visit.
+
+This gave us a big boost in agents strike rate and overall performance.
+
+Second, I applied xgboost, predicting who will place an order today if visited. Gave them the biggest rank.
+
+Testing this was a must, so I learned about A/B testing, and some other great bootstrapping ideas here [Practical Statistics](https://www.oreilly.com/library/view/practical-statistics-for/9781491952955/) Book.
+
+This pushed our strike rate from 40 to 73%.
+
+Then, I really now see that I lack probability knowledge and maths knowledge to be a data scientist, so I read [Essential maths for DS](https://www.amazon.eg/-/en/Essential-Math-Data-Science-Fundamental/dp/1098102932).
+
+Since my job was about sales operations, it was a necessary thing to automate discovering new sales areas and opportunity, previously, we used to draw polygons in areas we want to open, and then the agents are set there to wander and find retailers on their own.
+
+I got an idea, how about I get all streets know in this area and make blocks in the intersections and then convert the coords to google maps link and give 50 daily sequential links to agents to discover areas in a more naturally sequential way? I used omnix API to get streets data and geopandas to make all other operations, I learned how to work with geopandas from their docs, really straightforward.
+
+This project was big, applied everything I know about pandas and data structures and business knowledge to do it, and it's up and running now.
+
+I got praised for it and the head of data was impressed with the result and decided to give me access to snowflake directly to limit requests on metabase as the data was big and then I scaled the project to all regions we operate in.
+
+Then it was time to speak with the senior ds lead.
+
+I showed him all I wrote here, he recommended I get a strong foundation in linear algebra and calculus and probability.
+
+I got it, and now working on probability and statistics.
+
+I then told him I am really into causal inference (rwcommended by someone in my previous post here) and regression analysis.
+
+He said that's exactly what they need from the junior they want to hire, ""anyone can fit and predict nowdays"" he said, ""we need someone who can make an impact in all the stuff we don't have time for and teach him more cloud tools and maybe he gives us new ideas or show us new tools"" he elaborated.
+
+Right now I am studying probability and statistics and then will study [Causal Inference](https://www.oreilly.com/library/view/causal-inference-in/9781098140243/).
+
+
+I guess that's all, the most important thing is that you keep studying and never giving up, please, focus more on business context as it's overlooked.
+
+I hope this was useful to you guys.","😊Congrats! The summit of one mountain is the base of another, stay hard! ","Congrats! Could you share a summary of the books, resources, advice you found most helpful?","Okay okay spill the beans. We need a detailed roundup. What books and advice? 
+
+And yes, love this sub!!"
+2024-03-28,362,What is a Lead Junior Data Analyst?,,The blind leading the blind,You will have the responsibilities of a lead data scientist but you will be paid as a junior 😊,You can do easy projects on your own?
+2024-09-23,357,PSA: Meta is Ramping Up Product DS Hiring Again,"Lots of headcount, worth applying with a referral. 3 days RTO policy.
+
+Edit: I don't work there please stop asking me for referrals. Just heard this news through the grapevines. ",Actual job is just bog level analytics and dashboard stuff tho right?,"I worked at Meta for a bit as an IC5 DS. I was recruited and hired as a remote employee. Here's my experience:
+
+Analysis vs framework/strategy depends on level. IC5 is where you start talking about the data as much as you’re doing the analysis.
+
+I didn’t like Meta. I made it through two layoffs and had been on a very cool broadly-scoped team and was loving what I was doing. Then I got reorged into a team that was hyper-focused in the “forgot password” button and had a very shitty manager. A lot of what I was doing was comparing/predicting from experiments across platforms.
+
+I was IC5 and got shoehorned into making very small optimizations in an already highly-optimized space. It was constraining and given that it was the “year of efficiency,” I couldn’t jump teams. So I quit. I hated it. My manager told me that I need to be working 60hrs/week in order to “compete” with my IC5 peers. No thanks. Mgr told me to ""look around at what your peers are doing."" When I noticed they were logging in every weekend for 4-6 hours each day, I said to my manager ""yeah, but they're logging in on the weekends."" Their response: ""Well, they do what it takes."" Nope. Not for me. Work-life balance was given lip service but most managers didn't really care.
+
+I miss the paycheck and I miss the RSUs, but I do not miss working for Meta. The people were ***incredibly*** smart and ***33.333% of the worlds population touched the product I worked on on a daily basis***, but beyond that, Meta was not for me. Could be for some other folks.
+
+I found a smaller company just starting their DS journey and am getting paid the same but doing much more interesting work, from the simple to the large-scale ML challenges.
+
+Also, Meta's H1B visa process is absolutely fucked. I had a lot of teammates that were in a holding pattern associated with their Visas. They couldn't leave because they'd have had to find someone else to sponsor them. Many of them were stuck hoping that the issues that Meta encountered with the DOL could be overcome, and quickly, but more than a few I knew left because Meta was dragging their feet on so much of the immigration process. I know that a lot of immigrants were leaving because it was taking SO LONG to get their approval.
+
+  
+Edit: I think I built one dashboard while I was there.
+
+I did build a lot of automated analyses in Python. That was fun. What was fucking weird, though, was realizing that most DSs there really couldn't write very good Python code. I thought I was middling at best but when my first PR was approved with minimal comments and ""wow! this is great Python!"" I realized: shit. A lot DSs here just don't write good code.","Just got my IC5 offer, process seemed a little scuffed (3 months between passing phone screen and onsite?). Seems like they’re bouncing back from the 20% layoffs last year."
+2024-12-02,337,PowerBI is making me think about jumping ship,"As my work for the coming year is coming into focus, there is a heavy emphasis on building customer-facing ETL pipelines and dashboards. My team has chosen PowerBI as its dashboarding application of choice. Compared to building a web-app based dashboard with plotly dash or the like, making PowerBI dashboards is AGONIZING. I'm able to do most data transformations with SQL beforehand, but having to use powerquery or god forbid DAX for a viz-specific transformation feels like getting a root canal. I can't stand having to click around Microsoft's shitty UI to create plots that I could whip up in a few lines of code. 
+
+I'm strongly considering looking for a new opportunity and jumping ship solely to avoid having to work with PowerBI. I'm also genuinely concerned about my technical skills decaying while other folks on my team get to continue working on production models and genAI hotness.
+
+Anyone been in a similar situation? How did you handle it?
+
+TLDR: python-linux-sql data scientist being shoehorned into no-code/PowerBI, hates life   ","Having worked with Domo, Tableau, Qlik and PBI. I for the most part prefer PBI. It’s been some time since I used Tableau or Qlik but compared to Domo the functionality of the analytics is far superior imo. What PBI lacks are large amounts of out of the box visuals and it’s not significantly user friendly. But the filtering ability and function in Dax blow Domo’s out of the water. You can also create R and Python based visuals 
+
+The other points are valid I would not want to get stuck as aPBI developer if your wanted career path is different","This isn't a phenomena exclusive to PowerBI – your situation happens quite often! Maybe that gives you some comfort to know that you're not alone.
+
+Or maybe it sends a shiver down your spine to know that MLEs complain they are just glorified DS, DS complain their job is just glorified DA, and DA's complain their stuck in ""just Excel"" instead of using the shiny tools they were promised in the job description.
+
+My advice: It is what it is  ¯\\\_(ツ)\_/¯
+
+Most folks in this situation just use their free-time at work (or in the nights/evenings) to learn new technical skills, grind data/coding [interview questions](https://datalemur.com/questions) (<- shameless plug), or browse reddit. They do this, while waiting out the clock on an internal team switch, while simultaneously praying a recruiter slides into their LinkedIn DMs.
+
+The more pro-active folks start freelancing, creating LinkedIn content, teaching community college classes, or do an online masters, as a way to stay engaged/challenged.
+
+The senior folks just job switch, because their credentials/track record/network are good enough that it's possible to switch semi-easily if the fit is wrong.
+
+And a decent percentage of folks get stuck, and either drink themself to an early death, or productively pick up skiing/rock climbing/gym/fostering dogs to deal with the banality.
+
+It's all about your BATNA – your best alternative – how easy is it for you to walk away, and job hunt right now, realistically?","If your job title is Data Scientist or ML engineer, then I agree that there’s other things you could be working on instead. However, if you’re a data analyst, then using a data viz tool like PowerBi should be a normal part of the job.
+
+It’s honestly not that bad. If your model is thought out, then you only need to define your measures once and schedule a refresh frequency."
+2024-10-06,327,Unpaid intern position in Canada. Expecting the intern to do a lot of projects but for no pay. ,Check out this job at CONNECTMETA.AI:  https://www.linkedin.com/jobs/view/4041564585,"From that About The Company description, I don't even understand what that company does. Do they also sell candy?",Sounds like a great opportunity for wage theft.,It would be awful if this company was bombed with thousands of fake applications
+2024-06-11,325,[UPDATE]: I open-sourced the app I use to do my data science work faster!,,"Hi everyone!
+
+I built a tool that streamlines my data science work with Python notebooks using AI. I shared this app a few months ago ([here](https://www.reddit.com/r/datascience/comments/1agknrn/i_built_an_app_to_do_my_data_science_work_faster/)) and got some great feedback from you all. After some iterations, my buddy and I just released an open-source version catered to data scientists like ourselves!
+
+We created this tool to solve common problems we'd faced in our data science work at previous companies. We released it on GitHub yesterday, and I'd love for you all to take it for a spin: 
+
+[https://github.com/squaredtechnologies/thread](https://github.com/squaredtechnologies/thread)
+
+I would love to hear the community’s thoughts! 🙏",This looks great! Can I use models with ollama?,Stoked to try this out!
+2024-01-08,324,Pre screening assessments are getting insane,"I am a data scientist in industry. I applied for a job of data scientist. 
+
+I heard back regarding an assessment which is a word document from an executive assistant. The task is to automate anaysis for bullet masking cartilages. They ask to build an algorithm and share the package to them.
+
+No data was provided, just 1 image as an example with little  explanation . They expect a full on model/solution to be developed in 2 weeks. 
+
+Since when is this bullshit real, how is a data scientist expected to get the bullet cartilages of a 9mm handgun with processing and build an algorithm and deploy it in a package in the span of two weeks for a Job PRE-SCREENING.
+
+Never in my life saw any pre screening this tough. This is a flat out project to do on the job.
+
+
+Edit: i saw a lot of the comments from the people in the community. Thank you so much for sharing your stories. I am glad that I am not the only one that feels this way. 
+
+Update: the company expects candidates to find google images for them mind it, do the forensic analysis and then train a model for them. Everything is to be handed to them as a package. Its even more grunt work where people basically collect data for them and build models. 
+
+Update2: the hiring manager responds with saying this is a very basic straightforward task. Thats what the job does on a daily basis and is one of the easiest things a data scientist can do. Despite the overwhelming complexity and how tedious it is to manually do the thing. 
+","My general thought, F that! I'm not doing that much for a chance to interview. 
+
+I'm not saying this is what is happening; but some of these seem to be projects that they use as a pre-screening rather than pay for someone to do.
+
+If you want me to do 30 minutes to display basic competency (i.e. eda, elt, basic ML interpretation) that's fine. Anything more and you can kiss my @ss. 
+
+That's just my opinion though.",Free work maybe?,"Well as a SWE that moved into data analysis, this doesn't sound too far off from some interview tasks I have seen. I feel you completely. Its a completely unrealistic for someone working a full time job to perform these types of tasks in an interview.
+
+And all honesty, any job I have applied for with this much work required is simple for me. Do what I can in a hour or two, and then note: I am a working professional and I do not have the time to commit to providing a complete work. I hope that my efforts here have provided insight into how I approach my work. I would love to meet to further discuss the work I have done here.
+
+edit: additionally most of these jobs turned out to not be very worth it. So keep that in mind for how long you spend working."
+2024-02-09,317,Data science interviews are giant slogs still I see,"My department is cutting spend, so I decided to venture out and do some DS interviews and man I forgot how much trivia there is.
+
+Like I have been doing this niche job within the DS world (causal inference in the financial space) for 5 years now, and quite successfully I might add. Why do I need to be able to identify a quadratic trend or explain the three gradient descent algorithims ad nauseum? Will I ever need to pull out probability and machine learning vocabulary to do my job? I’ve been doing this (Causal Inference) work for which I’m interviewing for years, and these questions are not exemplary of this kind of work.
+
+It’s just not reflective of the real world. We have copilot, ChatGPT, and google to work with everyday. Just man, not looking forward to re-reading all my grad school statistics and algerbra notes in prep for these over the top interviews.","The slog I found were the coding test, where a full day or twos worth of work was asked for. An instant no in response to that ","All the gotcha questions to see if you also just read the same passage the interviewer did from ""Hands-on Machine Learning with scikit-learn and Tensorflow"" are a complete waste of time and indicate that at least the interviewer and probably the whole organization are immature in their approach to DS. 
+The only good way to conduct technical interviews that I have experienced is to present the interviewer with a dataset/problem-set and have them try to approach it in their own way. Then ask them why they did it the way they did it without looking for an exact vocab word.
+I don't have to remember the word ""heteroskedacticity"" to notice it and talk coherently about how to handle it.",[deleted]
+2024-05-25,321,Do you think LLM models are just Hype?,"I recently read an article talking about the AI Hype cycle, which in theory makes sense. As a practising Data Scientist myself, I see first-hand clients looking to want LLM models in their ""AI Strategy roadmap"" and the things they want it to do are useless. Having said that, I do see some great use cases for the LLMs.
+
+Does anyone else see this going into the Hype Cycle? What are some of the use cases you think are going to survive long term?
+
+[https://blog.glyph.im/2024/05/grand-unified-ai-hype.html](https://blog.glyph.im/2024/05/grand-unified-ai-hype.html)",They are super useful for what they are but there is absolutely no way there is a path to AGI from LLMs with current architectures.,"You can do some pretty amazing stuff with them. My industry is text heavy. Like all outputs are reports. LLMs are near game changers for us. We’ve already put them to good use, clients love them, and the results are incredibly useful.",I think they are actually useful for companies with NLP problems. A lot of companies don’t have them though
+2024-02-28,311,"If you are an X Analyst, what is your salary?","If you are an X Analyst, what is your salary?
+
+Curious as to what the market looks like right now. Glassdoor, Indeed, Payscale and Salary.com all have a degree of variance, and it also depends on what *kind* of analyst you are.
+
+I am:
+
+-Risk Analyst L1, Financial Services industry
+
+-Coming up to 2 YoE
+
+-Total current comp $66,500 a year
+
+-MCoL city, USA
+
+
+Personally, very curious to hear from any Data, Risk and Credit Risk analysts out there!","Here is my history:
+
+Data Analyst @ a university, 0 YOE, $40k
+
+Marketing Analyst @ Fintech, 2 YOE, $90k. Laid off 
+
+Data Analyst contract @ Google, 3 YOE, $152k. Made it the full 12 months.
+
+Data Scientist contract @ Snap, 4 YOE, $156k. 5 months in
+
+WTB FTE again 🫠","Risk Analytics Associate (senior analyst essentially)
+- 5 YOE, 3 as data analyst , 1 as business analyst 
+- 165k USD + 100k USD pre ipo (series D)  options 
+- remote in Canada but pay in USD","Risk Data Analyst/Scientist 110k. About to hit 3 YOE
+
+Electrical Engineering degree"
+2024-12-17,316,Did working in data make you feel more relativistic?,"When I started working in data I feel like I viewed the world as something that could be explained, measured and predicted if you had enough data.
+
+Now after some years I find myself seeing things a little bit different. You can tell different stories based on the same dataset, it just depends on how you look at it. Models can be accurate in different ways in the same context, depending on what you’re measuring.
+
+Nowadays I find myself thinking that objectively is very hard, because most things are just very complex. Data is a tool that can be used in any amount of ways in the same context 
+
+Does anyone else here feel the same?","Absolutely.
+
+It also made me more skeptical of research findings.","Absolutely, I can relate to this shift in perspective. When you first start with data, it's easy to believe that with enough information, you can get a clear, objective answer. Over time, though, you realize that data is open to interpretation, and the context you choose can change the story it tells. Models are just one way to frame things, and their accuracy often depends on what you're emphasizing or measuring. It’s a reminder that complexity and subjectivity are always in play.","We used to say, if you have ""enough data"" you can actually tell ""whatever you want"", if you know where to dig and dig deep enough.
+I'm a statistician by background, so I could be partial (but it could also be my age), but I do think that most of the problems in the data profession nowadays are caused by the takeover of algorithmic thinking from one side, and lately by a wave of software developers with no actual data training, thinking that all that's in data is database management, and new DS graduates that are not taught in schools and uni how to practically work, beyond scripts, and allegedly can't unfortunately learn it on the go as we used to do. 
+Everything nowadays seems reduced to pattern matching (whatever you think, this is what essentially ML and AI do) and coding. Critical thinking, problem solving, inference and explanaibility, the main tools in the old trade, seems unfortunately long gone and seen only as cumbersome."
+2024-06-15,314,From Journal of Ethics and IT,,Strange that so many people think of it as a search engine.,"Ever since ChatGPT and LLMs became a thing it's so refreshing and funny to see people who aren't in the field rediscover things that we've known for a long time lol.
+
+It's almost like they decided to ignore the research papers that were published before 2022.","I have called the LLM technology as horoscope machines. The results look right and follow the rules of language, but all links to reality are by chance."
+2024-09-26,305,I know a lot struggle with getting jobs. My experience is that AWS/GCP ML certs are more in-demand than anything else and framing yourself as a “business” person is much better than “tech”,"Stats, amazing. Math, amazing. Comp sci, amazing. But companies want problem solvers, meaning you can’t get jobs based off of what you learn in college. Regardless of your degree, gpa, or “projects”. 
+
+You need to speak “business” when selling yourself. Talk about problems you can solve, not tech or theory.
+
+Think of it as a foundation. Knowing the tech and fundamentals sets you up to “solve problems” but the person interviewing you (or the higher up making the final call) typically only cares about the output. Frame yourself in a business context, not an academic one. 
+
+The reason I bring up certs from the big companies is that they typically teach implementation not theory. 
+
+That and were on the trail end of most “migrations” where companies moved to the cloud a few years ago. They still have a few legacy on-prem solutions which they need people to shift over. Being knowledgeable in cloud platforms is indispensable in this era where companies hate on-prem. 
+
+IMO most people in tech need to learn the cloud. But if you’re a data scientist who knows both the modeling and implementation in a cloud company (which most companies use), you’re a step above the next dude who also had a masters in comp sci and undergrad in math/stats or vice versa ",Do you suggest to do these certifications? Do companies value them over experience?,Businesses certainly value story-telling! Data insights are for executive leaders who only send emails and read pretty graphs.,"Which one did you do? in term of certs.  
+And how long did it take you? thinking about it too"
+2024-05-28,306,You guys! I think I’m ready!,,I’m not ashamed to admit that “C++ for Dummies” single-handedly got me through my CPP class in undergrad and for that I’ll always harbor a bit of a soft spot for these books. On the other hand I may just be a dummy.,Guaranteed to reference R and/Python packages that will be 5 years out of date,"> Deploy math and stats
+
+The only correct answer when someone asks you what you do for a living..."
+2024-06-14,302,Survey finds payoff from AI projects is 'dismal',,"For clarity, this is talking about GenAI. And, I mean, duh. In the past 2 years, we've seen a slew of companies focusing on GenAI projects seemingly for no other reason than ""It's cool and everyone else is doing it and if we don't we'll be left behind.""
+
+And now the same ""business leaders"" are complaining that these initiatives return little to no value? It's what any sensible, experienced DS / MLE who wasn't drunk on ChatGPT Kool Aid could have told them before they started (and most likely did).
+
+GenAI is at early stage. Some companies will find productive ways to use it. Most won't and should have focused on other projects until the dust settles on GenAI and a clear way to make decisions on whether it can provide value for you emerges.","I posted something on LinkedIn about how in my industry AI has gone from the savior to a frustration in the course of like two years. It's really quite silly. There's a ton of value in it for the industry, but most AI companies are promising a ludicrously quick turnaround for ROI that's totally unrealistic. Or presenting it as a savior for ML projects that have failed because - as u/ghostofkilgore said - the data stinks worse than a week-old fish carcass. 
+
+Yes, there's value. Yes it will change the game. 
+
+No, we can't deliver measurable ROI with a new technology in a few months.",Back to using VLOOKUPS for projects
+2024-09-30,295,"Ok, 250k ($) INTERN in Data Science - how is this even possible?!","I didn't think this market would be able to surprise me with anything, but check this out.
+
+# 2025 Data Science Intern
+
+at Viking Global Investors New York, NY2025 Data Science Intern
+
+  
+*The base salary range for this position in New York City is annual* ***$175,000 to $250,000.*** *In addition to base salary, Viking employees may be eligible for other forms of compensation and benefits, such as a discretionary bonus, 100% coverage of medical and dental premiums, and paid lunches.*
+
+  
+
+
+Found it here: [https://jobs-in-data.com/](https://jobs-in-data.com/)
+
+Job offer: [https://boards.greenhouse.io/vikingglobalinvestors/jobs/5318105004](https://boards.greenhouse.io/vikingglobalinvestors/jobs/5318105004)","plant full placid gold jellyfish command seemly cats abounding observation
+
+ *This post was mass deleted and anonymized with [Redact](https://redact.dev/home)*","This seems like a quant dev/researcher position
+
+They also ask for your school name which I assume means they are looking for a specific top school","The salary is annualized; it's what they'd receive if they worked for a full year, not just over the summer."
+2024-01-28,296,"UPDATE #2: I built an app to make my job search a little more sane, and I thought others might like it too! No ads, no recruiter spam, etc.","Hey again everyone!
+
+&#x200B;
+
+We've made a lot of progress on [zen](https://zensearch.jobs/) in the past few months, so I'll drop a couple of the most important things / highlights about the app here:
+
+* Zen is still a candidate / seeker-first job board. This means we have no ads, we have no promoted jobs from companies who are paying us, we have no recruiters, etc. The whole point of Zen is to help you find jobs quickly at companies you're interested in without any headaches.
+* On that point, we'll send you emails notifying you when companies you care about post new jobs that match your preferences, so you don't need to continuously check their job boards.
+
+&#x200B;
+
+In the past few months, we've made some major changes! Many of them are [discussed in the changelog](https://zensearch.jobs/changelog):
+
+1. [We now have a much more feature-complete way of matching you to relevant jobs](https://zensearch.jobs/jobs)
+2. We've collected a ton of new jobs and companies, so we now have \~2,700 companies in our database and almost 100k open jobs!
+3. We've overhauled the UX to make it less noisy and easier for you to find jobs you care about.
+4. We also added [a feedback page](https://zensearch.jobs/feedback) to let you submit feedback about the app to us!
+
+&#x200B;
+
+I started building Zen when I was on the job hunt and realized it was harder than it should've been to just get notifications when a company I was interested in posted a job that was relevant to me. And we hope that this goal -- to cut out all the noise and make it easier for you to find great matches -- is valuable for everyone here :)  
+
+
+Here are the original posts:   
+
+
+* [https://www.reddit.com/r/datascience/comments/183562x/update\_i\_built\_an\_app\_to\_make\_my\_job\_search\_a/](https://www.reddit.com/r/datascience/comments/183562x/update_i_built_an_app_to_make_my_job_search_a/)
+* [https://www.reddit.com/r/datascience/comments/17s5fyq/i\_built\_an\_app\_to\_make\_my\_job\_search\_a\_little/](https://www.reddit.com/r/datascience/comments/17s5fyq/i_built_an_app_to_make_my_job_search_a_little/)
+
+&#x200B;
+
+[And here's one more link to the app](https://zensearch.jobs)","Wow thank you!
+
+Also, what’s the catch? ","Hi! Cool project, and a nice goal! It's exciting to see someone being able to ramp up a company/job database quickly!
+
+Not so long ago, I used to work on Search/Matching/Relevance in one of the largest job search websites in the world. I could probably help with some discussions/ideas, feel free to reach out!",How do you get the jobs data? Scraping or APis?
+2024-09-25,294,I am faster in Excel than R or Python ... HELP?!,"Is it only me or does anybody else find analyzing data with Excel much faster than with python or R?
+
+I imported some data in Excel and click click I had a Pivot table where I could perfectly analyze data and get an overview. Then just click click I have a chart and can easily modify the aesthetics. 
+
+Compared to python or R where I have to write code and look up comments - it is way more faster for me! 
+
+  
+In a business where time is money and everything is urgent I do not see the benefit of using R or Python for charts or analyses?","It comes down to the size of your data.  The larger the data(millions upon millions of rows), the more unfeasible excel becomes.  Using Power Query can help with larger data.  At a certain size though, spreadsheets become unwieldy.
+
+Excel isn't going anywhere though.  Entire nations are built on spreadhsheets.","If all you do is simple plotting with small datasets and no complex calculations then yeah, you don’t need a programming language.","If you have to do it every day all year, hard work in the front end with python or r will pay off very quickly. If you have to do it once, and it isn't very complex analysis, excel is the man"
+2024-07-29,290,Feeling lost as an entry level Data Scientist.,"Hi y'all. Just posting to vent/ask for advice.
+
+I was recently hired as a Data Scientist right out of school for a large government contractor. I was placed with the client and pretty much left alone from then on. The posting was for an entry level Data Analyst with some Power Bi background but since I have started, I have realized that it is more of a Data Engineering role that should probably have been posted as a mid level position.
+
+I have no team to work with, no mentor in the data realm, and nobody to talk to or ask questions about what I am working on. The client refers to me as the ""data guy"" and expects me to make recommendations for database solutions and build out databases, 
+ make front-end applications for users to interact with the data, and create visualizations/dashboards. 
+
+As I said, I am fresh out of school and really have no idea where to start. I have been piddling around for a few months decoding a gigantic Excel tracker into a more ingestible format and creating visualizations for it. The plus side of nobody having data experience is that nobody knows how long anything I do will take and they have given me zero deadlines or guidance for expectations.
+
+I have not been able to do any work with coding or analysis and I feel my skills atrophying. I hate the work, hate the location, hate the industry and this job has really turned me off of Data Science entirely. If it were not for the decent pay and hybrid schedule allowing me to travel, I would be far more depressed than I already am.
+
+Does anyone have any advice on how to make this a more rewarding experience? Would it look bad to switch jobs with less than a year of experience? Has anyone quit Data Science to become a farmer in the middle of Appalachia or just like.....walk into the woods and never rejoin society?",set your timer for 1 year and start looking for exit of your choice. All you needed was the entrance tbh.,"I've seen this before. They want some Power BI dashboards but forget that dashboards need data fed into them from somewhere. It's unfortunate for you, but they made a mistake in hiring someone straight out of school. They didn't and still don't know exactly what they want and now you are suffering for it. My advice is to start looking for a new job asap. It should not matter that you have been there less than one year (disclaimer: I am based in a northern European country). If a future employer asks, you can be honest; the job you took, was not what was advertised.
+
+While looking for a new job, take advantage of the fact that they give you zero deadlines. Experiment with using Python to do some of the things you'd normally do in Excel or study something you are interested in. Or just chill for a bit.","Dude, are you me from half a year ago? I was in that exact same position and... well... I switched jobs. Saw no real way to make the other job work when they expected me, a junior, to do the work of someone with probably 10+ years of experience and nobody there with any clue whatsoever about the whole data ecosystem. They just figured one data guy is as good as the next data guy. Well, I jumped ship at the first opportunity. Looks bad? Maybe. But I got a good job now and a lot less stress than before."
+2024-09-14,286,Tips for Being Great Data Scientist,"I'm just starting out in the world of data science. I work for a Fintech company that has a lot of challenging tasks and a fast pace. I've seen some junior developers get fired due to poor performance. I'm a little scared that the same thing will happen to me. I feel like I'm not doing the best job I can, it takes me longer to finish tasks and they're harder than they're supposed to be. That's why I want to know what are the tips to be an outstanding data scientist. What has worked for you? All answers are appreciated.","1) start with simpler models and if you need more “variance” only then move up. 
+2) More than model building, aspire to be a good EDA master. Understanding your data is extremely crucial skill (statistically) 
+3) Don’t forget to experiment, don’t ever put your own bias, trust only the data and the number (haha)
+4) Don’t work too hard to fine tune a model if it’s not performing well. Try multiple approaches. Experiment, experiment, experiment!!
+
+All the best :)","Here are some tips from my experience as ML engineer
+* Do not be disencouraged about tasks taking longer. That's usually normal, especially for research tasks where outcome is not certain. It gets better over time with more experience because you can reuse code and knowledge from previous projects. 
+* Use appropriate tools to solve problems. E.g. use xyz model because it solves the problem not because it's a cool model.
+* Similarly, with visualizations, use appropriate methods to present available data.
+* While thinking outside of the box is good, do not try to reinvent the wheel and do things in a non-standard way unless you have a good reason. For example, one of my colleagues used a pie chart to present timeseries data, which drastically decreased information that the visualization was showing and made a comparison between different months impossible. While presenting the data, at least in a table would do the job.
+* General advice for programmers: use LLMs to generate examples and brainstorm while programming. But do not trust LLMs blindly and do not use code that you don't understand.
+
+
+Also, I read somewhere about Mistakes data scientists make:
+1. Not plotting the target. Use histogram visualization for regression problems - it provides an insight on the distribution of the target. Use a bar plot for classification problems - it shows if the class distribution is balanced.
+2. Not thinking in terms of dimensionality. In tabular data problems, adding new columns has an exponential cost, i.e. more dimensions equals larger complexity.
+3. Not understanding bias & variance
+4. Not thinking about where error comes from 	- Common sources of error in a dataset are: Sampling error - arises from using statistics of a subset of a larger population; Sampling bias - samples having different probabilities than others; Measurement error - difference between measurement & true value.
+5. Not having a clean code - use PEP8.
+
+Edit: formatting","Try not to rush solutions. Do not try some fancy xxHDxx neural network with 36 layers and GELU activation unless its suitable for the tasks. A simple Logistic Regression works too sometimes and is cheaper in production. Invest a lot of time in understanding the problem. What helped for me generally at work is not comparing myself to others. For specific coding solutions, it helped me from jumping from the documentation to the source code of the package im using and to read the code commands. Best of luck in the wild."
+2024-03-23,288,Scikit-learn Visualization Guide: Making Models Speak,"Use the Display API to replace complex Matplotlib code 
+
+[ Scikit-learn Visualization Guide: Making Models Speak. ](https://preview.redd.it/pimy1i38a1qc1.png?width=896&format=png&auto=webp&s=f31492e48a5d39171c60d8e96ee8698c670327e7)
+
+# Introduction
+
+ In the journey of machine learning, explaining models with visualization is as important as training them. 
+
+ A good chart can show us what a model is doing in an easy-to-understand way. Here's an example: 
+
+[ Decision boundaries of two different generalization performances. ](https://preview.redd.it/3rrwu8rfa1qc1.png?width=863&format=png&auto=webp&s=9425bbe57deb98a854a40fdc0979149637078047)
+
+ This graph makes it clear that for the same dataset, the model on the right is better at generalizing. 
+
+ Most machine learning books prefer to use raw Matplotlib code for visualization, which leads to issues: 
+
+1. You have to learn a lot about drawing with Matplotlib.
+2. Plotting code fills up your notebook, making it hard to read.
+3. Sometimes you need third-party libraries, which isn't ideal in business settings.
+
+ Good news! Scikit-learn now offers Display classes that let us use methods like from\_estimator and from\_predictions to make drawing graphs for different situations much easier. 
+
+ Curious? Let me show you these cool APIs. 
+
+ 
+
+# Scikit-learn Display API Introduction
+
+### Use utils.discovery.all_displays to find available APIs
+
+ Scikit-learn (sklearn) always adds Display APIs in new releases, so it's key to know what's available in your version. 
+
+ Sklearn's [utils.discovery.all\_displays](https://scikit-learn.org/stable/modules/generated/sklearn.utils.discovery.all_displays.html?ref=dataleadsfuture.com#sklearn.utils.discovery.all_displays) lets you see which classes you can use. 
+
+    from sklearn.utils.discovery import all_displays
+    
+    displays = all_displays()
+    displays
+
+ For example, in my Scikit-learn 1.4.0, these classes are available: 
+
+    [('CalibrationDisplay', sklearn.calibration.CalibrationDisplay),
+     ('ConfusionMatrixDisplay',
+      sklearn.metrics._plot.confusion_matrix.ConfusionMatrixDisplay),
+     ('DecisionBoundaryDisplay',
+      sklearn.inspection._plot.decision_boundary.DecisionBoundaryDisplay),
+     ('DetCurveDisplay', sklearn.metrics._plot.det_curve.DetCurveDisplay),
+     ('LearningCurveDisplay', sklearn.model_selection._plot.LearningCurveDisplay),
+     ('PartialDependenceDisplay',
+      sklearn.inspection._plot.partial_dependence.PartialDependenceDisplay),
+     ('PrecisionRecallDisplay',
+      sklearn.metrics._plot.precision_recall_curve.PrecisionRecallDisplay),
+     ('PredictionErrorDisplay',
+      sklearn.metrics._plot.regression.PredictionErrorDisplay),
+     ('RocCurveDisplay', sklearn.metrics._plot.roc_curve.RocCurveDisplay),
+     ('ValidationCurveDisplay',
+      sklearn.model_selection._plot.ValidationCurveDisplay)]
+
+### Using inspection.DecisionBoundaryDisplay for decision boundaries
+
+ Since we mentioned it, let's start with decision boundaries. 
+
+ If you use Matplotlib to draw them, it's a hassle: 
+
+* Use np.linspace to set coordinate ranges;
+* Use plt.meshgrid to calculate the grid;
+* Use plt.contourf to draw the decision boundary fill;
+* Then use plt.scatter to plot data points.
+
+ Now, with  [inspection.DecisionBoundaryDispla](https://scikit-learn.org/stable/modules/generated/sklearn.inspection.DecisionBoundaryDisplay.html?ref=dataleadsfuture.com#sklearn-inspection-decisionboundarydisplay), you can simplify this process: 
+
+    from sklearn.inspection import DecisionBoundaryDisplay
+    from sklearn.datasets import load_iris
+    from sklearn.svm import SVC
+    from sklearn.pipeline import make_pipeline
+    from sklearn.preprocessing import StandardScaler
+    import matplotlib.pyplot as plt
+    
+    iris = load_iris(as_frame=True)
+    X = iris.data[['petal length (cm)', 'petal width (cm)']]
+    y = iris.target
+    
+    
+    svc_clf = make_pipeline(StandardScaler(), 
+                            SVC(kernel='linear', C=1))
+    svc_clf.fit(X, y)
+    
+    display = DecisionBoundaryDisplay.from_estimator(svc_clf, X, 
+                                                     grid_resolution=1000,
+                                                     xlabel=""Petal length (cm)"",
+                                                     ylabel=""Petal width (cm)"")
+    plt.scatter(X.iloc[:, 0], X.iloc[:, 1], c=y, edgecolors='w')
+    plt.title(""Decision Boundary"")
+    plt.show()
+
+ See the final effect in the figure: 
+
+[ Use DecisionBoundaryDisplay to draw a triple classification model. ](https://preview.redd.it/501h2r27b1qc1.png?width=665&format=png&auto=webp&s=f3614719f48e74c6aabd0d0754c6b08b80f87d02)
+
+ Remember, Display can only draw 2D, so make sure your data has only two features or reduced dimensions. 
+
+### Using calibration.CalibrationDisplay for probability calibration
+
+ To compare classification models, probability calibration curves show how confident models are in their predictions. 
+
+ Note that  [CalibrationDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.calibration.CalibrationDisplay.html?ref=dataleadsfuture.com#sklearn.calibration.CalibrationDisplay) uses the model's  predict\_proba. If you use a support vector machine, set probability to True: 
+
+    from sklearn.calibration import CalibrationDisplay
+    from sklearn.model_selection import train_test_split
+    from sklearn.datasets import make_classification
+    from sklearn.ensemble import HistGradientBoostingClassifier
+    
+    X, y = make_classification(n_samples=1000,
+                               n_classes=2, n_features=5,
+                               random_state=42)
+    X_train, X_test, y_train, y_test = train_test_split(X, y, 
+                                                        test_size=0.3, random_state=42)
+    proba_clf = make_pipeline(StandardScaler(), 
+                              SVC(kernel=""rbf"", gamma=""auto"", 
+                                  C=10, probability=True))
+    proba_clf.fit(X_train, y_train)
+    
+    CalibrationDisplay.from_estimator(proba_clf, 
+                                                X_test, y_test)
+    
+    hist_clf = HistGradientBoostingClassifier()
+    hist_clf.fit(X_train, y_train)
+    
+    ax = plt.gca()
+    CalibrationDisplay.from_estimator(hist_clf,
+                                      X_test, y_test,
+                                      ax=ax)
+    plt.show()
+
+[ Charts drawn by CalibrationDisplay. ](https://preview.redd.it/ovcp8hcgb1qc1.png?width=599&format=png&auto=webp&s=93515b81145abbb70424dcc69bf0cf8569ac4e3a)
+
+### Using metrics.ConfusionMatrixDisplay for confusion matrices
+
+ When assessing classification models and dealing with imbalanced data, we look at precision and recall. 
+
+ These break down into TP, FP, TN, and FN – a confusion matrix. 
+
+ To draw one, use  [metrics.ConfusionMatrixDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.ConfusionMatrixDisplay.html?ref=dataleadsfuture.com#sklearn-metrics-confusionmatrixdisplay). It's well-known, so I'll skip the details. 
+
+    from sklearn.datasets import fetch_openml
+    from sklearn.ensemble import RandomForestClassifier
+    from sklearn.metrics import ConfusionMatrixDisplay
+    
+    digits = fetch_openml('mnist_784', version=1)
+    X, y = digits.data, digits.target
+    rf_clf = RandomForestClassifier(max_depth=5, random_state=42)
+    rf_clf.fit(X, y)
+    
+    ConfusionMatrixDisplay.from_estimator(rf_clf, X, y)
+    plt.show()
+
+[ Charts drawn with ConfusionMatrixDisplay. ](https://preview.redd.it/tfbcdin8f1qc1.png?width=572&format=png&auto=webp&s=b1eaaf8e085e1cff8bb9c4bd971dade508010390)
+
+### metrics.RocCurveDisplay and metrics.DetCurveDisplay
+
+ These two are together because they're often used to evaluate side by side. 
+
+ [RocCurveDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.RocCurveDisplay.html?ref=dataleadsfuture.com#sklearn.metrics.RocCurveDisplay) compares TPR and FPR for the model. 
+
+ For binary classification, you want low FPR and high TPR, so the upper left corner is best. The Roc curve bends towards this corner. 
+
+ Because the Roc curve stays near the upper left, leaving the lower right empty, it's hard to see model differences. 
+
+ So, we also use [DetCurveDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.DetCurveDisplay.html?ref=dataleadsfuture.com#sklearn.metrics.DetCurveDisplay) to draw a Det curve with FNR and FPR. It uses more space, making it clearer than the Roc curve. 
+
+ The perfect point for a Det curve is the lower left corner. 
+
+    from sklearn.metrics import RocCurveDisplay
+    from sklearn.metrics import DetCurveDisplay
+    
+    X, y = make_classification(n_samples=10_000, n_features=5,
+                               n_classes=2, n_informative=2)
+    X_train, X_test, y_train, y_test = train_test_split(X, y, 
+                                                        test_size=0.3, random_state=42,
+                                                        stratify=y)
+    
+    
+    classifiers = {
+        ""SVC"": make_pipeline(StandardScaler(), SVC(kernel=""linear"", C=0.1, random_state=42)),
+        ""Random Forest"": RandomForestClassifier(max_depth=5, random_state=42)
+    }
+    
+    fig, [ax_roc, ax_det] = plt.subplots(1, 2, figsize=(10, 4))
+    for name, clf in classifiers.items():
+        clf.fit(X_train, y_train)
+        
+        RocCurveDisplay.from_estimator(clf, X_test, y_test, ax=ax_roc, name=name)
+        DetCurveDisplay.from_estimator(clf, X_test, y_test, ax=ax_det, name=name)
+
+[ Comparison Chart of RocCurveDisplay and DetCurveDisplay. ](https://preview.redd.it/odavl54yh1qc1.png?width=884&format=png&auto=webp&s=6408e319b099ce12c3eff70e788ed0224558e099)
+
+### Using metrics.PrecisionRecallDisplay to adjust thresholds
+
+ With imbalanced data, you might want to shift recall and precision. 
+
+* For email fraud, you want high precision.
+* For disease screening, you want high recall to catch more cases.
+
+ You can adjust the threshold, but what's the right amount? 
+
+ Here, [metrics.PrecisionRecallDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.PrecisionRecallDisplay.html?ref=dataleadsfuture.com#sklearn-metrics-precisionrecalldisplay) can help. 
+
+    from xgboost import XGBClassifier
+    from sklearn.datasets import load_wine
+    from sklearn.metrics import PrecisionRecallDisplay
+    
+    wine = load_wine()
+    X, y = wine.data[wine.target<=1], wine.target[wine.target<=1]
+    X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3,
+                                                        stratify=y, random_state=42)
+    
+    xgb_clf = XGBClassifier()
+    xgb_clf.fit(X_train, y_train)
+    
+    PrecisionRecallDisplay.from_estimator(xgb_clf, X_test, y_test)
+    plt.show()
+
+[ Charting xgboost model evaluation using PrecisionRecallDisplay.  ](https://preview.redd.it/8giy5tr8i1qc1.png?width=489&format=png&auto=webp&s=06b96373c182f515a655d6f4029f44982c87b05d)
+
+ This shows that models following Scikit-learn's design can be drawn, like xgboost here. Handy, right? 
+
+### Using metrics.PredictionErrorDisplay for regression models
+
+ We've talked about classification, now let's talk about regression. 
+
+ Scikit-learn's [metrics.PredictionErrorDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.PredictionErrorDisplay.html?ref=dataleadsfuture.com#sklearn-metrics-predictionerrordisplay) helps assess regression models. 
+
+    from sklearn.svm import SVR
+    from sklearn.metrics import PredictionErrorDisplay
+    
+    rng = np.random.default_rng(42)
+    X = rng.random(size=(200, 2)) * 10
+    y = X[:, 0]**2 + 5 * X[:, 1] + 10 + rng.normal(loc=0.0, scale=0.1, size=(200,))
+    
+    reg = make_pipeline(StandardScaler(), SVR(kernel='linear', C=10))
+    reg.fit(X, y)
+    
+    fig, axes = plt.subplots(1, 2, figsize=(8, 4))
+    PredictionErrorDisplay.from_estimator(reg, X, y, ax=axes[0], kind=""actual_vs_predicted"")
+    PredictionErrorDisplay.from_estimator(reg, X, y, ax=axes[1], kind=""residual_vs_predicted"")
+    plt.show()
+
+[Two charts were drawn by PredictionErrorDisplay.](https://preview.redd.it/9uxuobuti1qc1.png?width=764&format=png&auto=webp&s=7db276b2a7d637cf53887e4cebe87b9a23593b9b)
+
+ As shown, it can draw two kinds of graphs. The left shows predicted vs. actual values – good for linear regression. 
+
+ However, not all data is perfectly linear. For that, use the right graph. 
+
+ It compares real vs. predicted differences, a residuals plot. 
+
+ This plot's banana shape suggests our data might not fit linear regression. 
+
+ Switching from a linear to an rbf kernel can help. 
+
+    reg = make_pipeline(StandardScaler(), SVR(kernel='rbf', C=10))
+
+[ A visual demonstration of the improved model performance.  ](https://preview.redd.it/fsu1yqg0j1qc1.png?width=763&format=png&auto=webp&s=860447d0c8a1c0c38539f5fac16998ed928c8714)
+
+ See, with rbf, the residual plot looks better. 
+
+### Using model_selection.LearningCurveDisplay for learning curves
+
+ After assessing performance, let's look at optimization with [LearningCurveDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.LearningCurveDisplay.html?ref=dataleadsfuture.com#sklearn.model_selection.LearningCurveDisplay).
+
+  First up, learning curves – how well the model generalizes with different training and testing data, and if it suffers from variance or bias. 
+
+ As shown below, we compare a DecisionTreeClassifier and a GradientBoostingClassifier to see how they do as training data changes. 
+
+    from sklearn.tree import DecisionTreeClassifier
+    from sklearn.ensemble import GradientBoostingClassifier
+    from sklearn.model_selection import LearningCurveDisplay
+    
+    X, y = make_classification(n_samples=1000, n_classes=2, n_features=10,
+                               n_informative=2, n_redundant=0, n_repeated=0)
+    
+    tree_clf = DecisionTreeClassifier(max_depth=3, random_state=42)
+    gb_clf = GradientBoostingClassifier(n_estimators=50, max_depth=3, tol=1e-3)
+    
+    train_sizes = np.linspace(0.4, 1.0, 10)
+    fig, axes = plt.subplots(1, 2, figsize=(10, 4))
+    LearningCurveDisplay.from_estimator(tree_clf, X, y,
+                                        train_sizes=train_sizes,
+                                        ax=axes[0],
+                                        scoring='accuracy')
+    axes[0].set_title('DecisionTreeClassifier')
+    LearningCurveDisplay.from_estimator(gb_clf, X, y,
+                                        train_sizes=train_sizes,
+                                        ax=axes[1],
+                                        scoring='accuracy')
+    axes[1].set_title('GradientBoostingClassifier')
+    plt.show()
+
+[ Comparison of the learning curve of two different models. ](https://preview.redd.it/2ljyfl9aj1qc1.png?width=896&format=png&auto=webp&s=7d7af8bd8a4295c54f6f5c3ce41caf2fd2ddb0c1)
+
+ The graph shows that although the tree-based GradientBoostingClassifier maintains good accuracy on the training data, its generalization capability on test data does not have a significant advantage over the DecisionTreeClassifier. 
+
+### Using model_selection.ValidationCurveDisplay for visualizing parameter tuning
+
+ So, for models that don't generalize well, you might try adjusting the model's regularization parameters to tweak its performance. 
+
+ The traditional approach is to use tools like GridSearchCV or Optuna to tune the model, but these methods only give you the overall best-performing model and the tuning process is not very intuitive. 
+
+ For scenarios where you want to adjust a specific parameter to test its effect on the model, I recommend using [model\_selection.ValidationCurveDisplay](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.ValidationCurveDisplay.html?ref=dataleadsfuture.com#sklearn.model_selection.ValidationCurveDisplay) to visualize how the model performs as the parameter changes. 
+
+    from sklearn.model_selection import ValidationCurveDisplay
+    from sklearn.linear_model import LogisticRegression
+    
+    param_name, param_range = ""C"", np.logspace(-8, 3, 10)
+    lr_clf = LogisticRegression()
+    
+    ValidationCurveDisplay.from_estimator(lr_clf, X, y,
+                                          param_name=param_name,
+                                          param_range=param_range,
+                                          scoring='f1_weighted',
+                                          cv=5, n_jobs=-1)
+    plt.show()
+
+[ Fine-tuning of model parameters plotted with ValidationCurveDisplay. ](https://preview.redd.it/5dcgo35jj1qc1.png?width=634&format=png&auto=webp&s=ed3d587e59d31902951ba0c9869ccd2bc39476d4)
+
+&#x200B;
+
+# Some regrets
+
+ After trying out all these Displays, I must admit some regrets: 
+
+ 
+
+* The biggest one is that most of these APIs lack detailed tutorials, which is probably why they're not well-known compared to Scikit-learn's thorough documentation.
+* These APIs are scattered across various packages, making it hard to reference them from a single place.
+* The code is still pretty basic. You often need to pair it with Matplotlib's APIs to get the job done. A typical example is DecisionBoundaryDisplay  
+, where after plotting the decision boundary, you still need Matplotlib to plot the data distribution.
+* They're hard to extend. Besides a few methods validating parameters, it's tough to simplify my model visualization process with tools or methods; I end up rewriting a lot.
+
+ I hope these APIs get more attention, and as versions upgrade, visualization APIs become even easier to use. 
+
+ 
+
+# Conclusion
+
+ In the journey of machine learning, explaining models with visualization is as important as training them. 
+
+ This article introduced various plotting APIs in the current version of scikit-learn. 
+
+ With these APIs, you can simplify some Matplotlib code, ease your learning curve, and streamline your model evaluation process. 
+
+ Due to length, I didn't expand on each API. If interested, you can check the [official documentation](https://scikit-learn.org/stable/visualizations.html?ref=dataleadsfuture.com) for more details. 
+
+ Now it's your turn. What are your expectations for visualizing machine learning methods? Feel free to leave a comment and discuss. 
+
+ This article was originally published on my personal blog [Data Leads Future](https://www.dataleadsfuture.com/scikit-learn-visualization-guide-making-models-speak/). ","Very nicely done. Thanks. Do you use seaborn? I really like it, as it also can plot interactive diagrams.","you can also use sklearn-evaluation, it has a bunch of extra things: [https://sklearn-evaluation.ploomber.io/en/latest/intro.html](https://sklearn-evaluation.ploomber.io/en/latest/intro.html)",Awesome post! You should also explore scikit-plot! Have really good graphs and they are easy to use.
+2024-09-15,284,"Free Generative AI courses by NVIDIA (limited period)
+","NVIDIA is offering many free courses at its [Deep Learning Institute](https://nvda.ws/3X9i910). Some of my favourites
+
+1. [**Building RAG Agents with LLMs**](https://nvda.ws/3XpYrzo): This course will guide you through the practical deployment of an RAG agent system (how to connect external files like PDF to LLM).
+2. [**Generative AI Explained**](https://nvda.ws/3XpYrPU): In this no-code course, explore the concepts and applications of Generative AI and the challenges and opportunities present. *Great for GenAI beginners!*
+3. [**An Even Easier Introduction to CUDA**](https://nvda.ws/4dPktkQ)**:** The course focuses on utilizing NVIDIA GPUs to launch massively parallel CUDA kernels, enabling efficient processing of large datasets.
+4. [**Building A Brain in 10 Minutes:**](https://nvda.ws/3XtDhQQ) Explains the explores the biological inspiration for early neural networks. Good for Deep Learning beginners.
+
+I tried a couple of them and they are pretty good, especially the coding exercises for the **RAG framework** (how to connect external files to an LLM). Worth giving a try !!",Thank you so much for sharing all of this.,Thanks for the post my guy!,"Do the courses I enrolled in have an expiration date? I don't have much time for them right now, but it would be disappointing if they were no longer available when I return in a few months."
+2024-08-04,279,Does anyone else get intimidated going through the Statistics subreddit?,"I sometimes lurk on Statistics and AskStatistics subreddit. It’s probably my own lack of understanding of the depth but the kind of knowledge people have over there feels insane. I sometimes don’t even know the things they are talking about, even as basic as a t test. This really leaves me feel like an imposter working as a Data Scientist. On a bad day, it gets to the point that I feel like I should not even look for a next Data Scientist job and just stay where I am because I got lucky in this one.
+
+Have you lurked on those subs?
+
+Edit: Oh my god guys! I know what a t test is. I should  have worded it differently. Maybe I will find the post and link it here 😭
+
+Edit 2: Example of a comment 
+
+https://www.reddit.com/r/statistics/s/PO7En2Mby3","I used to feel that way, then I decided that I would subscribe to those subs and if I ever didn't know what they were talking about, I'd google it and try to learn a little (kind of a ""new years resolution""). I still don't understand everything they say, but I've learned an incredible amount since I started doing that. A lot of it is just statistics jargon for things most data scientists are already familiar with, like ""covariate"" instead of ""feature"", or ""two way fixed effects model"" is the same thing as ""linear regression with two categorical features"" (e.g. date and geo region).
+But some of it is totally brand new and has revolutionized my understanding of statistics. Especially things related to causal inference: ANOVA, experiment design, double ML, influence functions, causal DAGs, the entire field of econometrics...
+
+
+I'd highly recommend immersing yourself in it. It's like learning another language; if you're constantly exposed to this stuff, you'll start picking it up by osmosis.","If it makes you feel any better, I have a masters in statistics and get the same feeling.",[deleted]
+2024-11-26,281,Just spent the afternoon chatting with ChatGPT about a work problem. Now I am a convert. ,"
+I have to build an optimization algorithm on a domain I have not worked in before (price sensitivity based, revenue optimization) 
+
+Well, instead of googling around, I asked ChatGPT which we do have available at work. And it was eye opening. 
+
+I am sure tomorrow when I review all my notes I’ll find errors. However, I have key concepts and definitions outlined with formulas. I have SQL/Jinja/ DBT and Python code examples to get me started on writing my solution - one that fits my data structure and complexities of my use case. 
+
+Again. Tomorrow is about cross checking the output vs more reliable sources. But I got so much knowledge transfered to me. I am within a day so far in defining the problem. 
+
+Unless every single thing in that output is completely wrong, I am definitely a convert. This is probably very old news to many but I really struggled to see how to use the new AI tools for anything useful. Until today. ","I find chat GPT is most helpful as a research tool like this, when you don't necessarily have the vocabulary to Google effectively",I find it’s useful to work with it for about and hour. Then copy and paste the code with new directions into a new chat and start over. It’s much better at building upon existing code in a new session than editing its own work in the same session.,"I think you should always be suspicious when ChatGPT seems ""good"" only when you're using it in domains you have no experience 😅"
+2024-11-21,284,Are Notebooks Being Overused in Data Science?”,"In my company, the data engineering GitHub repository is about 95% python and the remaining 5% other languages. However, for the data science, notebooks represents 98% of the repository’s content.
+
+To clarify, we primarily use notebooks for developing models and performing EDAs. Once the model meets expectations, the code is rewritten into scripts and moved to the iMLOps repository. 
+
+This is my first professional experience, so I am curious about whether that is the normal flow or the standard in industry or we are abusing of notebooks.  How’s the repo distributed in your company?
+
+","I suppose the 98% is because notebooks are ""verbose"". E.g, put one notebook and one python file with exact same codr alongside one another, the notebook will have much more content.","From my experience with the data science team (I was a principal data jack of all trades in a team comprised of analysts, engineers and scientists of about 26 people) the share of JN (Edit: Jupyter Notebooks) in fit was > 0.85. so comparable I would say. 
+
+Models for production were moved to/recreated in product/client specific repos.","You might be interested in [Beyond Jupyter](https://transferlab.ai/trainings/beyond-jupyter/):
+
+""Beyond Jupyter is a collection of self-study materials on software design, with a specific focus on machine learning applications, which demonstrates how sound software design can accelerate both development and experimentation."""
+2024-02-01,280,"I built an app to do my data science work faster, and I thought others here may like it too!",,"Hi everyone! I shared this in r/ChatGPT the other day and I thought people here may like it as well.
+
+I built a tool that streamlines my data science work with Python notebooks using AI! I’ve been having a bunch of fun tackling issues I’ve typically had when working with notebooks, including:
+
+* spending (too much) time in visualization library documentation to figure out how to color something a certain way
+* finding repetitive boilerplate code to get started
+* searching online to find new code to integrate into mine
+* not knowing how to recover from errors
+
+ChatGPT has been super helpful in tackling some of these but I wanted to integrate it directly into my workflow, and so I built this! I would love to hear the community’s thoughts 🙏","How do you plan to differentiate from other notebook-type tools with AI assistance, i.e., Hex?","What is the difference between this and noteable, deepnote, datalore, notebooks in VS code and Pycharm with AI integrations ..?"
+2024-04-18,277,Data Scientist: job preparation guide 2024,"I have been hunting jobs for almost 4 months now. It was after 2 years, that I opened my eyes to the outside world and in the beginning, the world fell apart because I wasn't aware of how much the industry has changed and genAI and LLMs were now mandatory things. Before, I was just limited to using chatGPT as UI. 
+
+So, after preparing for so many months it felt as if I was walking in circles and running across here and there without an in-depth understanding of things. I went through around 40+ job posts and studied their requirements, (for a medium seniority DS position). [So, I created a plan and then worked on each task one by one.](https://github.com/xandie985/data-scientist-roadmap2024) Here, if anyone is interested, you can take a look at the important tools and libraries, that are relevant for the job hunt.
+
+[Github](https://github.com/xandie985/data-scientist-roadmap2024?tab=readme-ov-file), [Notion](https://www.notion.so/AI-Roadmap-2024-b06e9b87fe8940f191b68d7100f01eed)
+
+**I am open to your suggestions and edits**, Happy preparation!  
+","For entry level DS reading this thread: relax, you don't need to learn all of this to get a job.","No one's quizzing a DS hire on k8s, dask, uvicorn, etc. Good to recognize the terms and know of the bare minimum related terminology (e.g. what's a k8s pod and that uvicorn manages workers), but that's about the extent","If you know all these, you are an organization ."
+2024-12-19,273,"Project: Hey, wait – is employee performance really Gaussian distributed??
+A data scientist’s perspective ",,"
+> My reading of the more modern literature is that they’ve basically forgotten the Zener & Shockley papers, which I find to have the most compelling data.
+
+Pretty good summary overall, but I would disagree with this. Organizational researchers (of many which you cited) understands that this is true. The issue is in the implementation and what get's picked up by executives. There is very little evidence that forced distributions/ratings (aka firing a fixed % of low performers) is effective (Moon et al., 2016 & Wijayanti et al., 2024), but CEOs find this appealing - likely for cost reasons. And more complex systems of performance management are difficult to implement, so many folks just go with the standard approach.  
+
+Overall, I think you capture the main point well: Job performance is a very difficult thing to capture. In many knowledge based jobs in the US, performance is not how many widgets you produced, it's much more complex (see Dalal, 2005's tripartite perspective of job performance). It is often based on subject performance ratings, of which there are many objective, subjective, political and organizational aspects that factor into it. It's a noisy criteria so improving it is challenging.","Agreed that we should consider far more things pareto distributed.
+
+I think your definition of low performers and high performers based on the median is arbitrary (especially now that we're assuming a pareto distribution), making your ""3x as many low as high performers"" conclusion arbitrary as well.
+
+Enlightening read - thanks for writing and sharing!",Very interesting read!! Thanks for sharing!
+2024-06-01,274,What is the biggest challenge currently facing data scientists?,"That is not finding a job. 
+
+I had this as an interview question. ",Stakeholders who don't know wtf they want and are consistently upset you don't read their minds.,Trying to convince my manager that ai won’t solve every problem,"In order for me:
+
+1. Simultaneously convincing non-technical executives that every wave of data science innovation *can* solve problems they think can't, and *can't* solve some problems they think can.
+
+2. Data, specifically the gap between the data you need to deliver what stakeholders want (which is also the data stakeholders think they have) and the actual data.
+
+3. Frameworks that make it easier to deploy and scale a model. Like, by now I'd expect someone to have developed a containerized framework where you drop a chunk of code, tell it what the inputs are and what the outputs are, and let it loose on a cluster. Instead it still feels like every implementation of standard regression/classification/time series forecasting is a brand new adventure."
+2024-03-15,275,A website for you to learn NLP,"Hi all,
+
+I made a website that details NLP from beginning to end. It covers a lot of the foundational methods including primers on the usual stuff (LA, calc, etc.) all the way ""up to"" stuff like Transformers.
+
+I know there's tons of resources already out there and you probably will get better explanations from YouTube videos and stuff but you could use this website as kind of a reference or maybe you could use it to clear something up that is confusing. I made it mostly for myself initially and some of the explanations later on are more my stream of consciousness than anything else but I figured I'd share anyway in case it is helpful for anyone. At worst, it at least is like an ordered walkthrough of NLP stuff
+
+I'm sure there's tons of typos or just some things I wrote that I misunderstood so any comments or corrects are welcome, you can feel free to message me and I'll make the changes.
+
+It's mostly just meant as a public resource and I'm not getting anything from this (don't mean for this to come across as self-promotion or anything) but yeah, have a look!
+
+[www.nlpbegin.com](https://www.nlpbegin.com/)","On a quick skim, it seems really nice. I don't personally like learning from videos.
+
+Bookmarking for later; will comment again if I end up going through it. Thanks for sharing and please reply here if you make other things like this in the future. It's a nice style",Very cool. I don’t use NLP now but I might in the future. Bookmarked for sure,"Did a quick navigation of the website and it looks really cool man. I haven't been working on NLP for the past two years, but wanted to visit the subject again right from the pre-neural networks era, and your website seems to be a great fit for me. Additionally, you've also covered neural nets and other pre-requisites. Great work, man! Will share this across my circle as well :)"
